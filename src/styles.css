@@ -503,10 +503,12 @@ button, input, a {
 
 .session-thumb {
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
+  max-height: 360px; /* optional cap so tall flyers don't overwhelm the grid */
+  object-fit: contain;
+  aspect-ratio: auto;
   border-bottom: 1.5px solid var(--border);
-  background: #e9e6de;
+  background: var(--surface-alt);
   display: block;
 }
 
