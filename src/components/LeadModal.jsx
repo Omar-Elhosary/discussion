@@ -23,7 +23,7 @@ export default function LeadModal({ onComplete }) {
         body: JSON.stringify({ name: name.trim(), phone: phone.trim() })
       });
     } catch {
-      // Continue gracefully even when offline
+      // Offline graceful fallback
     }
 
     localStorage.setItem(

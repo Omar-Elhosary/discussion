@@ -1,22 +1,13 @@
-# Discussion v2 — Vercel-Ready Neo-Brutalist Minimal Platform
+# Discussion v3 — Minimalist Light/Dark + CSV Export
 
-## Features
-- **Unified Light High-Minimalism Brand Theme** (`#FAF8F3` grid, `Anton` / `Space Grotesk` / `Cairo`, crisp `1.5px solid #111111` borders, `3px 3px 0px #111111` hard shadows, Neon Lime `#D9F241` accents).
-- **Routing**:
-  - `/` — 3-section Landing Page (Promotion Hero, Previous Sessions from `data/sessions.json`, Contact & Join CTA).
-  - `/discussion` — Interactive Practice App with Topics & Exams sidebar, list/card view toggle, solved counter + reset, and `Join Us` CTA in the navbar.
-- **Zero-Auth First-Visit Lead Capture**: Prompts for Name & Phone/WhatsApp number once and stores leads via `/api/lead` (SQLite with WAL mode).
-- **External WhatsApp Link**: Controlled in `data/config.json`.
-- **Previous Sessions Cards**: Controlled in `data/sessions.json`.
-- **Vercel Hosting Ready**: Includes `vercel.json` with SPA rewrites and `/api/lead.js` serverless function.
+## What's New
+1. **Light / Dark Minimalist Toggle:** Switch directly from the Sun/Moon icon in the navbar (`data-theme="light"` or `data-theme="dark"`), persisted in `localStorage`.
+2. **Landing Page Hero Visual:** Split hero layout matching your reference image with the tilted SQL `sessions` schema card, lime offset shadow, and `OMAR ZAKY` pill.
+3. **CSV Export Endpoint (`/api/leads.csv`):** Download collected leads as a CSV file. Set `EXPORT_SECRET` in Vercel environment variables to protect it (`GET /api/leads.csv?key=YOUR_SECRET`).
+4. **Clean Phone UI (`<= 768px`):** Removes `Solved: 0` counter and the list/card toggle icons from the navbar, keeping only `Brand`, `Theme Switch`, and `Join Us` so nothing overflows, and keeps questions in scrolling list mode.
 
 ## Local Run
 ```bash
 npm install
 npm run dev
 ```
-
-## Deploy to Vercel
-1. Push `discussion-app-v2` to GitHub.
-2. Import into Vercel (Framework Preset: **Vite**).
-3. Deploy — `vercel.json` handles routing automatically.

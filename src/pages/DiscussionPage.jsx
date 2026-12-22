@@ -1,17 +1,17 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { RotateCcw, List, Square, Menu, X, ArrowRight, ExternalLink } from 'lucide-react';
+import { RotateCcw, List, Square, Menu, X, ArrowRight, ExternalLink, Sun, Moon } from 'lucide-react';
 import rawQuestions from '../../data/questions.json';
 import config from '../../data/config.json';
 import QuestionCard from '../components/QuestionCard.jsx';
 
-const STORAGE_KEY = 'discussion_progress_v2';
+const STORAGE_KEY = 'discussion_progress_v3';
 
 function makeId(q, idx) {
   return `${q.source || 'src'}-${q.Classification || 'topic'}-${idx}`;
 }
 
-export default function DiscussionPage() {
+export default function DiscussionPage({ theme, onToggleTheme }) {
   const questions = useMemo(
     () => rawQuestions.map((q, idx) => ({ ...q, id: makeId(q, idx) })),
     []
@@ -31,6 +31,17 @@ export default function DiscussionPage() {
   );
   const [cardIndex, setCardIndex] = useState(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  // Force scrolling list mode on phone screens (<= 768px)
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 768px)');
+    const sync = () => {
+      if (mq.matches) setViewMode('list');
+    };
+    sync();
+    mq.addEventListener('change', sync);
+    return () => mq.removeEventListener('change', sync);
+  }, []);
 
   useEffect(() => {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
@@ -88,6 +99,7 @@ export default function DiscussionPage() {
         </div>
 
         <div className="nav-right">
+          {/* Hidden automatically on phones (<= 768px) via CSS */}
           <div className="counter-box" title="Solved questions">
             <span>Solved: {solvedCount}</span>
             <button type="button" className="icon-btn" onClick={handleReset} aria-label="Reset counter">
@@ -95,6 +107,7 @@ export default function DiscussionPage() {
             </button>
           </div>
 
+          {/* Hidden automatically on phones (<= 768px) via CSS */}
           <div className="view-toggle" role="group" aria-label="View mode">
             <button
               type="button"
@@ -114,6 +127,17 @@ export default function DiscussionPage() {
               <Square size={14} />
             </button>
           </div>
+
+          {/* Always visible on desktop & mobile */}
+          <button
+            type="button"
+            className="theme-toggle-btn"
+            onClick={onToggleTheme}
+            aria-label="Toggle light/dark theme"
+            title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+          >
+            {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+          </button>
 
           <a href={config.whatsappUrl} target="_blank" rel="noreferrer" className="neo-btn lime sm">
             <span>Join Us</span>
@@ -198,6 +222,7 @@ export default function DiscussionPage() {
                   question={q}
                   selectedChoice={progress[q.id]}
                   onSelectChoice={handleSelectChoice}
+                  theme={theme}
                 />
               ))}
             </div>
@@ -209,6 +234,7 @@ export default function DiscussionPage() {
                   question={currentCard}
                   selectedChoice={progress[currentCard.id]}
                   onSelectChoice={handleSelectChoice}
+                  theme={theme}
                 />
               )}
 

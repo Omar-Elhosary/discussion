@@ -1,8 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 
-// Uses SQLite (better-sqlite3) when running on persistent Node/local environments,
-// and gracefully uses /tmp/leads.sqlite on Vercel Serverless Functions.
 let db = null;
 
 async function getDb() {
@@ -36,9 +34,11 @@ export default async function handler(req, res) {
   if (req.method === 'GET') {
     try {
       const database = await getDb();
-      const rows = database.prepare('SELECT id, name, phone, created_at FROM leads ORDER BY id DESC LIMIT 1000').all();
+      const rows = database
+        .prepare('SELECT id, name, phone, created_at FROM leads ORDER BY id DESC LIMIT 1000')
+        .all();
       return res.status(200).json({ leads: rows });
-    } catch (err) {
+    } catch {
       return res.status(200).json({ leads: [], note: 'SQLite unavailable in this runtime' });
     }
   }
@@ -61,8 +61,7 @@ export default async function handler(req, res) {
         success: true,
         lead: { id: info.lastInsertRowid, name: cleanName, phone: cleanPhone }
       });
-    } catch (err) {
-      // Never block user onboarding if serverless SQLite binary isn't installed in a build
+    } catch {
       return res.status(200).json({
         success: true,
         fallback: true,

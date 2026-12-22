@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Highlight, themes } from 'prism-react-renderer';
 import { ChevronDown, ChevronUp, HelpCircle, BookOpen } from 'lucide-react';
 
-export default function QuestionCard({ question, selectedChoice, onSelectChoice }) {
+export default function QuestionCard({ question, selectedChoice, onSelectChoice, theme }) {
   const isAnswered = Boolean(selectedChoice);
   const correctChoice = question['correct choice'];
   const [showExplanation, setShowExplanation] = useState(isAnswered);
@@ -27,7 +27,11 @@ export default function QuestionCard({ question, selectedChoice, onSelectChoice 
 
       {question['Code Block'] && question['Code Block'].trim() !== '' && (
         <div className="code-box">
-          <Highlight theme={themes.github} code={question['Code Block']} language="python">
+          <Highlight
+            theme={theme === 'dark' ? themes.vsDark : themes.github}
+            code={question['Code Block']}
+            language="python"
+          >
             {({ style, tokens, getLineProps, getTokenProps }) => (
               <pre style={{ ...style, background: 'transparent', margin: 0 }}>
                 {tokens.map((line, i) => (
