@@ -1,7 +1,7 @@
 [
   {
     "id": "session-1",
-    "videoPreview": "/src/assets/SQL.png",
+    "videoPreview": "/assets/SQL.png",
     "date": "Fri - 27/11/2026",
     "sessionTitle": "SQL Database",
     "whatWeCovered": "Entities, Relationships, Keys, Operations, JOINs, Python SQlite3",
@@ -11,7 +11,7 @@
   },
   {
     "id": "session-2",
-    "videoPreview": "/src/assets/BIN.jpg",
+    "videoPreview": "/assets/BIN.jpg",
     "date": "Fri - 4/12/2026",
     "sessionTitle": "Binary Search",
     "whatWeCovered": "Time Complexity, Alogrithms and Binary Search interactive game to let you understand in a nutshell",
@@ -21,7 +21,7 @@
   },
   {
     "id": "session-3",
-    "videoPreview": "/src/assets/MIDTERM.jpeg",
+    "videoPreview": "/assets/MIDTERM.jpeg",
     "date": "Fri - 11/12/2026",
     "sessionTitle": "Midterm Revision",
     "whatWeCovered": "Solving over 100 Problems From Previous Exams. We covered from variables, datatypes and if conditions to loops, iterations and nested functions. A 400-EGP award for the 1st place in the session!",
