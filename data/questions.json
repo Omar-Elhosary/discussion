@@ -1,0 +1,34 @@
+[
+  {
+    "Question Title": "Consider following fragment of code for converting Celsius temperatures to Fahrenheit using the correct rule:",
+    "Code Block": "c = int(input(\"Temp. in Celsius>\"))\nf = 9.0 // 5.0 * c + 32.0\nprint(f)",
+    "choices": [
+      { "A": "works fine" },
+      { "B": "syntax error" },
+      { "C": "logical error" },
+      { "D": "generates runtime error for certain values of c" }
+    ],
+    "correct choice": "C",
+    "Tags": ["operators", "floor division", "errors"],
+    "Classification": "operators",
+    "level": "easy",
+    "source": "Term spring 26",
+    "brief explanation": "Using floor division (9.0 // 5.0 = 1.0) instead of true division (9.0 / 5.0 = 1.8) produces wrong Fahrenheit values, which is a logical error."
+  },
+  {
+    "Question Title": "Which of following swaps the values of X and Y?",
+    "Code Block": "",
+    "choices": [
+      { "A": "X, Y = Y, X" },
+      { "B": "S = X; Y = S; X = Y" },
+      { "C": "S = X; X = Y; Y = X" },
+      { "D": "B. and C." }
+    ],
+    "correct choice": "A",
+    "Tags": ["variables", "tuple unpacking", "assignment"],
+    "Classification": "variables",
+    "level": "easy",
+    "source": "Term spring 26",
+    "brief explanation": "Python supports simultaneous tuple packing and unpacking (X, Y = Y, X) to swap two variables cleanly."
+  }
+]

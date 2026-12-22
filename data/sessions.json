@@ -1,0 +1,32 @@
+[
+  {
+    "id": "session-1",
+    "videoPreview": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+    "date": "Nov 2026",
+    "sessionTitle": "Python Fundamentals & Data Structures",
+    "whatWeCovered": "Strings, lists, tuples, dictionaries, and real-world supermarket checkout logic.",
+    "price": 0,
+    "ctaLabel": "Watch it for Free",
+    "accent": "lime"
+  },
+  {
+    "id": "session-2",
+    "videoPreview": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    "date": "Dec 2026",
+    "sessionTitle": "Midterm Fall 2026 Deep Revision",
+    "whatWeCovered": "Solving 30 exam-grade MCQ questions covering operators, loops, flowcharts, and tracing.",
+    "price": 150,
+    "ctaLabel": "Watch it for - 150 EGP",
+    "accent": "salmon"
+  },
+  {
+    "id": "session-3",
+    "videoPreview": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80",
+    "date": "Jan 2027",
+    "sessionTitle": "SQLite & Relational Databases Live",
+    "whatWeCovered": "Schema design, JOINs, indexes, and building fast local-first backends.",
+    "price": 200,
+    "ctaLabel": "Live for - 200 EGP",
+    "accent": "purple"
+  }
+]
