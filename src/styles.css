@@ -106,6 +106,13 @@ button, input, a {
   box-shadow: 3px 3px 0px #111111;
 }
 
+.neo-btn.blue {
+  background: #0072b1;
+  color: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 3px 3px 0px #ffffff;
+}
+
 [data-theme="dark"] .neo-btn.lime {
   border-color: #FFFFFF;
   box-shadow: 3px 3px 0px #FFFFFF;
