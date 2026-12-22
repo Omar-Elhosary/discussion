@@ -46,11 +46,11 @@ export default function LandingPage({ theme, onToggleTheme }) {
           <div className="status-eyebrow">Programming Discussions</div>
           <h1 className="hero-title">
             LEARN.<br />
-            <span className="accent-lime">DEBATE.</span><br />
-            <span className="accent-salmon">SHIP.</span>
+            <span className="accent-lime">COMPETE.</span><br />
+            <span className="accent-salmon">WIN.</span>
           </h1>
           <p className="hero-sub">
-            Practical, peer-to-peer engineering sessions and interactive exam revisions designed to help you master Python, SQL, and problem-solving fast.
+            Practical Sessions designed with passion to let you master Programming Zero.
           </p>
           <div className="hero-actions">
             <a href={whatsappUrl} target="_blank" rel="noreferrer" className="neo-btn lime">
