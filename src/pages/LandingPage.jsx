@@ -167,7 +167,6 @@ export default function LandingPage({ theme, onToggleTheme }) {
             <span>Contact Me</span>
           </a>
           <a href="https://www.linkedin.com/in/omar-elhosary/" target="_blank" rel="noreferrer" className="neo-btn blue">
-            <MessageCircle size={16} />
             <span>Linkedin</span>
           </a>
         </div>

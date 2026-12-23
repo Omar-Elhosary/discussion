@@ -1,79 +1,50 @@
-import fs from 'fs';
-import path from 'path';
+import { list } from '@vercel/blob';
 
-function escapeCsv(val) {
-  const s = String(val ?? '');
-  if (/[",\n\r]/.test(s)) {
-    return `"${s.replace(/"/g, '""')}"`;
+const LEADS_PREFIX = 'leads/leads.json';
+
+function escapeCsv(value) {
+  const str = String(value ?? '');
+  if (/[",\n\r]/.test(str)) {
+    return `"${str.replace(/"/g, '""')}"`;
   }
-  return s;
+  return str;
 }
 
-function normalizeLeads(input) {
-  if (!Array.isArray(input)) return [];
-  return input
-    .map((item, idx) => ({
-      id: item?.id ?? idx + 1,
-      name: String(item?.name ?? '').trim(),
-      phone: String(item?.phone ?? '').trim(),
-      created_at: String(item?.created_at ?? item?.savedAt ?? '').trim()
-    }))
-    .filter((r) => r.name || r.phone);
-}
-
-async function readFromKv() {
-  const url = process.env.KV_REST_API_URL;
-  const token = process.env.KV_REST_API_TOKEN;
-  if (!url || !token) return null;
-
-  const res = await fetch(`${url}/lrange/discussion:leads/0/-1`, {
-    headers: { Authorization: `Bearer ${token}` }
+async function readLeadsFromBlob(token) {
+  const { blobs } = await list({
+    prefix: LEADS_PREFIX,
+    limit: 20,
+    token
   });
-  if (!res.ok) return null;
-  const data = await res.json();
-  const rawList = Array.isArray(data?.result) ? data.result : [];
-  return normalizeLeads(
-    rawList.map((entry) => {
-      try {
-        return typeof entry === 'string' ? JSON.parse(entry) : entry;
-      } catch {
-        return null;
-      }
-    }).filter(Boolean)
-  );
-}
 
-async function readFromSqlite() {
-  const dbPath =
-    process.env.SQLITE_PATH ||
-    (process.env.VERCEL
-      ? '/tmp/discussion_leads.sqlite'
-      : path.resolve(process.cwd(), 'data/discussion_leads.sqlite'));
-
-  if (!fs.existsSync(dbPath)) return null;
-  const { default: Database } = await import('better-sqlite3');
-  const db = new Database(dbPath, { readonly: true });
-  try {
-    const rows = db
-      .prepare('SELECT id, name, phone, created_at FROM leads ORDER BY id DESC')
-      .all();
-    return normalizeLeads(rows);
-  } finally {
-    db.close();
+  if (!blobs || blobs.length === 0) {
+    return [];
   }
-}
 
-function buildCsv(rows) {
-  const header = 'id,name,phone,created_at';
-  const lines = rows.map((r) =>
-    [escapeCsv(r.id), escapeCsv(r.name), escapeCsv(r.phone), escapeCsv(r.created_at)].join(',')
-  );
-  return '\uFEFF' + [header, ...lines].join('\r\n');
+  const latest = [...blobs].sort(
+    (a, b) => new Date(b.uploadedAt).getTime() - new Date(a.uploadedAt).getTime()
+  )[0];
+
+  const response = await fetch(latest.url, {
+    headers: { Authorization: `Bearer ${token}` },
+    cache: 'no-store'
+  });
+
+  if (!response.ok) {
+    throw new Error(`Failed to read private blob (${response.status})`);
+  }
+
+  const data = await response.json();
+  return Array.isArray(data) ? data : [];
 }
 
 export default async function handler(req, res) {
-  if (req.method !== 'GET' && req.method !== 'POST') {
-    res.setHeader('Allow', 'GET, POST');
+  if (req.method === 'OPTIONS') {
+    return res.status(200).end();
+  }
+
+  if (req.method !== 'GET') {
+    res.setHeader('Allow', 'GET, OPTIONS');
     return res.status(405).send('Method not allowed');
   }
 
@@ -83,44 +54,32 @@ export default async function handler(req, res) {
     return res.status(401).send('Unauthorized');
   }
 
-  let rows = [];
-  let source = 'none';
+  const token = process.env.DISCUSSION_READ_WRITE_TOKEN;
+  if (!token) {
+    return res.status(500).send('Missing DISCUSSION_READ_WRITE_TOKEN environment variable.');
+  }
 
   try {
-    const kvRows = await readFromKv();
-    if (kvRows && kvRows.length > 0) {
-      rows = kvRows;
-      source = 'kv';
-    }
-  } catch {
-    // Continue to next source
-  }
+    const rows = await readLeadsFromBlob(token);
+    const header = 'id,name,phone,created_at';
+    const lines = rows.map((row) =>
+      [
+        escapeCsv(row.id),
+        escapeCsv(row.name),
+        escapeCsv(row.phone),
+        escapeCsv(row.created_at)
+      ].join(',')
+    );
+    const csv = '\uFEFF' + [header, ...lines].join('\r\n');
 
-  if (rows.length === 0) {
-    try {
-      const sqliteRows = await readFromSqlite();
-      if (sqliteRows && sqliteRows.length > 0) {
-        rows = sqliteRows;
-        source = 'sqlite';
-      }
-    } catch {
-      // Continue to POST fallback
-    }
+    res.setHeader('Content-Type', 'text/csv; charset=utf-8');
+    res.setHeader('Content-Disposition', 'attachment; filename="discussion-leads.csv"');
+    res.setHeader('Cache-Control', 'no-store, max-age=0');
+    res.setHeader('X-Leads-Count', String(rows.length));
+    res.setHeader('X-Leads-Source', 'vercel-blob');
+    return res.status(200).send(csv);
+  } catch (err) {
+    console.error('GET /api/leads.csv error:', err);
+    return res.status(500).send(`Failed to export leads: ${err.message}`);
   }
-
-  if (rows.length === 0 && req.method === 'POST') {
-    const bodyLeads = normalizeLeads(req.body?.leads);
-    if (bodyLeads.length > 0) {
-      rows = bodyLeads;
-      source = 'request-fallback';
-    }
-  }
-
-  const csv = buildCsv(rows);
-  res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', 'attachment; filename="discussion-leads.csv"');
-  res.setHeader('Cache-Control', 'no-store, max-age=0');
-  res.setHeader('X-Leads-Count', String(rows.length));
-  res.setHeader('X-Leads-Source', source);
-  return res.status(200).send(csv);
 }

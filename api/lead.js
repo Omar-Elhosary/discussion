@@ -1,29 +1,37 @@
-import fs from 'fs';
-import path from 'path';
+import { list, put } from '@vercel/blob';
 
-let db = null;
+const LEADS_PREFIX = 'leads/leads.json';
 
-async function getDb() {
-  if (db) return db;
-  const { default: Database } = await import('better-sqlite3');
-  const dbPath = process.env.VERCEL
-    ? '/tmp/discussion_leads.sqlite'
-    : path.resolve(process.cwd(), 'data/discussion_leads.sqlite');
+function getBlobToken() {
+  return process.env.DISCUSSION_READ_WRITE_TOKEN;
+}
 
-  const dir = path.dirname(dbPath);
-  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+async function readLeadsFromBlob(token) {
+  const { blobs } = await list({
+    prefix: LEADS_PREFIX,
+    limit: 20,
+    token
+  });
 
-  db = new Database(dbPath);
-  db.pragma('journal_mode = WAL');
-  db.exec(`
-    CREATE TABLE IF NOT EXISTS leads (
-      id INTEGER PRIMARY KEY AUTOINCREMENT,
-      name TEXT NOT NULL,
-      phone TEXT NOT NULL,
-      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
-    )
-  `);
-  return db;
+  if (!blobs || blobs.length === 0) {
+    return [];
+  }
+
+  const latest = [...blobs].sort(
+    (a, b) => new Date(b.uploadedAt).getTime() - new Date(a.uploadedAt).getTime()
+  )[0];
+
+  const response = await fetch(latest.url, {
+    headers: { Authorization: `Bearer ${token}` },
+    cache: 'no-store'
+  });
+
+  if (!response.ok) {
+    throw new Error(`Failed to read private blob (${response.status})`);
+  }
+
+  const data = await response.json();
+  return Array.isArray(data) ? data : [];
 }
 
 export default async function handler(req, res) {
@@ -31,44 +39,69 @@ export default async function handler(req, res) {
     return res.status(200).end();
   }
 
+  const token = getBlobToken();
+  if (!token) {
+    return res.status(500).json({
+      error: 'Missing DISCUSSION_READ_WRITE_TOKEN environment variable.'
+    });
+  }
+
   if (req.method === 'GET') {
+    const secret = process.env.EXPORT_SECRET;
+    const providedKey = req.query?.key || req.headers['x-export-key'];
+    if (secret && providedKey !== secret) {
+      return res.status(401).json({ error: 'Unauthorized' });
+    }
+
     try {
-      const database = await getDb();
-      const rows = database
-        .prepare('SELECT id, name, phone, created_at FROM leads ORDER BY id DESC LIMIT 1000')
-        .all();
-      return res.status(200).json({ leads: rows });
-    } catch {
-      return res.status(200).json({ leads: [], note: 'SQLite unavailable in this runtime' });
+      const leads = await readLeadsFromBlob(token);
+      return res.status(200).json({ count: leads.length, leads });
+    } catch (err) {
+      console.error('GET /api/leads error:', err);
+      return res.status(500).json({
+        error: 'Failed to load leads from Blob store',
+        details: err.message
+      });
     }
   }
 
   if (req.method === 'POST') {
+    const { name, phone } = req.body || {};
+    const cleanName = String(name || '').trim();
+    const cleanPhone = String(phone || '').trim();
+
+    if (!cleanName || !cleanPhone) {
+      return res.status(400).json({ error: 'Name and phone number are required.' });
+    }
+
     try {
-      const { name, phone } = req.body || {};
-      const cleanName = String(name || '').trim();
-      const cleanPhone = String(phone || '').trim();
+      const existing = await readLeadsFromBlob(token);
+      const entry = {
+        id: Date.now(),
+        name: cleanName,
+        phone: cleanPhone,
+        created_at: new Date().toISOString()
+      };
 
-      if (!cleanName || !cleanPhone) {
-        return res.status(400).json({ error: 'Name and phone number are required.' });
-      }
+      const updated = [...existing, entry];
 
-      const database = await getDb();
-      const stmt = database.prepare('INSERT INTO leads (name, phone) VALUES (?, ?)');
-      const info = stmt.run(cleanName, cleanPhone);
-
-      return res.status(201).json({
-        success: true,
-        lead: { id: info.lastInsertRowid, name: cleanName, phone: cleanPhone }
+      await put(LEADS_PREFIX, JSON.stringify(updated, null, 2), {
+        access: 'private',
+        addRandomSuffix: true,
+        contentType: 'application/json',
+        token
       });
-    } catch {
-      return res.status(200).json({
-        success: true,
-        fallback: true,
-        message: 'Saved locally in browser.'
+
+      return res.status(201).json({ success: true, lead: entry });
+    } catch (err) {
+      console.error('POST /api/leads error:', err);
+      return res.status(500).json({
+        error: 'Failed to save lead to Blob store',
+        details: err.message
       });
     }
   }
 
+  res.setHeader('Allow', 'GET, POST, OPTIONS');
   return res.status(405).json({ error: 'Method not allowed' });
 }
