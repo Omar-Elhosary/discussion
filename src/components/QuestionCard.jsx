@@ -19,7 +19,7 @@ export default function QuestionCard({ question, selectedChoice, onSelectChoice,
       <div className="card-meta-row">
         <span className={`level-pill ${level}`}>{level}</span>
         <span style={{ fontSize: 12, fontWeight: 700, textTransform: 'uppercase', color: 'var(--text-muted)' }}>
-          {question.Classification}
+          {question.topic}
         </span>
       </div>
 
