@@ -50,22 +50,53 @@ export default function DiscussionPage({ theme, onToggleTheme }) {
   const { topics, exams } = useMemo(() => {
     const tMap = new Map();
     const eMap = new Map();
+    const eHasIncluded = new Map();
+
     for (const q of questions) {
-      if (q.Classification) tMap.set(q.Classification, (tMap.get(q.Classification) || 0) + 1);
-      if (q.source) eMap.set(q.source, (eMap.get(q.source) || 0) + 1);
+      const isTopicExcluded = q.topic_excluded === true;
+      const isExamExcluded = q.exam_excluded === true;
+
+      if (q.Classification && !isTopicExcluded) {
+        tMap.set(q.Classification, (tMap.get(q.Classification) || 0) + 1);
+      }
+
+      if (q.source) {
+        if (!isExamExcluded) {
+          eMap.set(q.source, (eMap.get(q.source) || 0) + 1);
+          eHasIncluded.set(q.source, true);
+        }
+      }
     }
+
     return {
       topics: Array.from(tMap.entries()).map(([name, count]) => ({ name, count })),
-      exams: Array.from(eMap.entries()).map(([name, count]) => ({ name, count }))
+      exams: Array.from(eMap.entries())
+        .filter(([name]) => eHasIncluded.get(name) === true)
+        .map(([name, count]) => ({ name, count }))
     };
   }, [questions]);
 
-  const filtered = useMemo(() => {
-    if (!selectedFilter) return questions;
-    if (selectedFilter.type === 'topic') {
-      return questions.filter((q) => q.Classification === selectedFilter.value);
+  useEffect(() => {
+    if (selectedFilter) return;
+    if (topics.length > 0) {
+      setSelectedFilter({ type: 'topic', value: topics[0].name });
+    } else if (exams.length > 0) {
+      setSelectedFilter({ type: 'exam', value: exams[0].name });
     }
-    return questions.filter((q) => q.source === selectedFilter.value);
+  }, [topics, exams, selectedFilter]);
+
+  const filtered = useMemo(() => {
+    if (!selectedFilter) {
+      return questions.filter((q) => q.topic_excluded !== true);
+    }
+    if (selectedFilter.type === 'topic') {
+      return questions.filter(
+        (q) => q.Classification === selectedFilter.value && q.topic_excluded !== true
+      );
+    }
+    return questions.filter(
+      (q) => q.source === selectedFilter.value && q.exam_excluded !== true
+    );
   }, [questions, selectedFilter]);
 
   useEffect(() => {

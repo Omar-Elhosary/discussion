@@ -88,7 +88,7 @@ export default async function handler(req, res) {
       blob: { pathname: blob.pathname, url: blob.url },
     });
   } catch (err) {
-    console.error("Lead.js error:", err);
+    console.error("lead.js error:", err);
     return res.status(500).json({
       error: "Failed to append lead to clients/phones.json",
       details: err.message,
