@@ -1,5 +1,216 @@
 [
   {
+    "Question Title": "A flowchart has a step that asks \"Is X greater than Y?\" and then goes one way for Yes and another way for No. Which shape is used for this step?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Diamond"
+      },
+      {
+        "B": "Parallelogram"
+      },
+      {
+        "C": "Rectangle"
+      },
+      {
+        "D": "Oval"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "flowchart",
+      "decision"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Flowcharts",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "Yes/No decision branches are represented by a diamond shape in flowcharts."
+  },
+  {
+    "Question Title": "Which expression gives the integer (int) value 3?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "6 / 2"
+      },
+      {
+        "B": "3 ** 1.0"
+      },
+      {
+        "C": "int('3.0')"
+      },
+      {
+        "D": "7 // 2"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "operators",
+      "floor division",
+      "int"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Operators & Expressions",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "7 // 2 performs integer floor division yielding int 3. (6 / 2 and 3 ** 1.0 return float 3.0; int('3.0') raises ValueError.)"
+  },
+  {
+    "Question Title": "A phone book keeps a list of numbers for each person. What is the output?",
+    "Code Block": "book = {'Ali': ['010', '012'], 'Mona': ['011']}\nbook['Mona'].append('015')\nprint(len(book['Mona']), book['Ali'][1])",
+    "choices": [
+      {
+        "A": "1 012"
+      },
+      {
+        "B": "2 010"
+      },
+      {
+        "C": "2 012"
+      },
+      {
+        "D": "3 012"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "dictionaries",
+      "lists"
+    ],
+    "Classification": "Data Structures",
+    "topic": "Dictionaries",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "Mona's list becomes ['011', '015'] (len 2), and book['Ali'][1] is '012'."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "a = True\nb = False\nprint(not a or b, not (a and b))",
+    "choices": [
+      {
+        "A": "True True"
+      },
+      {
+        "B": "False False"
+      },
+      {
+        "C": "False True"
+      },
+      {
+        "D": "True False"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "boolean logic",
+      "operators"
+    ],
+    "Classification": "Conditionals",
+    "topic": "Boolean Logic",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "not True or False is False; not (True and False) is not False = True."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "grid = [[1, 5, 2],\n        [7, 0, 3],\n        [4, 4, 9]]\ncount = 0\nfor row in grid:\n    for x in row:\n        if x == 0:\n            break\n        count += 1\nprint(count)",
+    "choices": [
+      {
+        "A": "4"
+      },
+      {
+        "B": "9"
+      },
+      {
+        "C": "8"
+      },
+      {
+        "D": "7"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "nested loops",
+      "break"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "Break & Continue",
+    "level": "medium",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "Row 0 adds 3, Row 1 adds 1 then breaks at 0 (skipping 0 and 3), Row 2 adds 3. Total = 7."
+  },
+  {
+    "Question Title": "What happens when this code runs?",
+    "Code Block": "print(greet())\n\ndef greet():\n    return 'hi'",
+    "choices": [
+      {
+        "A": "It prints hi"
+      },
+      {
+        "B": "It prints None"
+      },
+      {
+        "C": "It prints greet"
+      },
+      {
+        "D": "An error, because greet is used before it is defined"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "functions",
+      "NameError"
+    ],
+    "Classification": "Functions",
+    "topic": "Function Definition & Calls",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "Python executes top to bottom; calling greet() before its def raises NameError."
+  },
+  {
+    "Question Title": "The folder has no file called missing.txt. Which error does this code raise?",
+    "Code Block": "f = open('missing.txt')\nprint(f.read())",
+    "choices": [
+      {
+        "A": "ValueError"
+      },
+      {
+        "B": "ZeroDivisionError"
+      },
+      {
+        "C": "No error: it prints an empty line"
+      },
+      {
+        "D": "FileNotFoundError"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "files",
+      "FileNotFoundError"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "File Modes & Writing",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "Opening a nonexistent file in default read mode ('r') raises FileNotFoundError."
+  },
+  {
     "Question Title": "An LLM reads and writes text as tokens. What is a token?",
     "Code Block": "",
     "choices": [
@@ -26,7 +237,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Tokens are short text chunks (words, subwords, or punctuation) that LLMs process."
   },
   {
@@ -56,7 +267,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Once conversation length exceeds the context window, earlier tokens fall outside what the model sees."
   },
   {
@@ -86,38 +297,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Pre-training exposes the model to massive text and code corpora to learn language patterns and facts."
-  },
-  {
-    "Question Title": "A flowchart has a step that asks \"Is X greater than Y?\" and then goes one way for Yes and another way for No. Which shape is used for this step?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Diamond"
-      },
-      {
-        "B": "Parallelogram"
-      },
-      {
-        "C": "Rectangle"
-      },
-      {
-        "D": "Oval"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "flowchart",
-      "decision"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Flowcharts",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Yes/No decision branches are represented by a diamond shape in flowcharts."
   },
   {
     "Question Title": "A team has finished writing a program. They now run it with many different inputs to find and fix mistakes before giving it to users. Which phase of the program development life cycle is this?",
@@ -147,7 +328,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Running the completed code with many inputs to find and fix errors before release is Debugging and Testing."
   },
   {
@@ -177,7 +358,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "An IDE integrates code editing, running, and debugging tools to help write programs and fix errors."
   },
   {
@@ -208,38 +389,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Starting from f = 1 and multiplying by i = 1, 2, ..., n computes the factorial 1 × 2 × ... × n."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "a = True\nb = False\nprint(not a or b, not (a and b))",
-    "choices": [
-      {
-        "A": "True True"
-      },
-      {
-        "B": "False False"
-      },
-      {
-        "C": "False True"
-      },
-      {
-        "D": "True False"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "boolean logic",
-      "operators"
-    ],
-    "Classification": "Conditionals",
-    "topic": "Boolean Logic",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "not True or False is False; not (True and False) is not False = True."
   },
   {
     "Question Title": "What is the output?",
@@ -268,38 +419,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "7 % 2 == 0 is False (enters outer else), and 7 > 5 is True, so it prints C."
-  },
-  {
-    "Question Title": "A phone book keeps a list of numbers for each person. What is the output?",
-    "Code Block": "book = {'Ali': ['010', '012'], 'Mona': ['011']}\nbook['Mona'].append('015')\nprint(len(book['Mona']), book['Ali'][1])",
-    "choices": [
-      {
-        "A": "1 012"
-      },
-      {
-        "B": "2 010"
-      },
-      {
-        "C": "2 012"
-      },
-      {
-        "D": "3 012"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "dictionaries",
-      "lists"
-    ],
-    "Classification": "Data Structures",
-    "topic": "Dictionaries",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Mona's list becomes ['011', '015'] (len 2), and book['Ali'][1] is '012'."
   },
   {
     "Question Title": "What is the output?",
@@ -328,7 +449,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The `in` operator checks dictionary keys only: 'a' is a key (True), 1 is a value (False)."
   },
   {
@@ -359,7 +480,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "sorted(a) returns a new sorted list leaving a unchanged; appending 0 to a does not affect b."
   },
   {
@@ -390,7 +511,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "b = a aliases the same list object, so b.append(4) mutates a as well."
   },
   {
@@ -420,7 +541,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'cat' is in 'concatenate' (True); 'Cat' fails case-sensitivity (False); 'tea' is not contiguous (False)."
   },
   {
@@ -451,7 +572,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'banana' has 3 'a's, and replace('an', 'AN') replaces both occurrences yielding 'bANANa'."
   },
   {
@@ -482,7 +603,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "strip() yields 'Hello World' (length 11); lower().startswith('hello') is True."
   },
   {
@@ -512,7 +633,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Tuple unpacking sets x = 3, y = 7; y - x is 4 and point[0] * 2 is 6."
   },
   {
@@ -543,7 +664,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "JOIN matches the primary key students.id to the foreign key enrollments.student_id."
   },
   {
@@ -574,7 +695,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Primary keys enforce uniqueness; inserting duplicate id 3 fails with a constraint error."
   },
   {
@@ -604,7 +725,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "In relational terminology, a column is an attribute, a row is a tuple/record, and a table is a relation."
   },
   {
@@ -635,7 +756,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Row id=3 is Luxor (1800); adding 100 updates its price to 1900."
   },
   {
@@ -666,7 +787,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Only Cairo has days < 4 (3), so deleting it leaves 4 rows."
   },
   {
@@ -697,7 +818,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "After inserting Fayoum (700), both Cairo (900) and Fayoum (700) have price < 1000."
   },
   {
@@ -728,38 +849,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Two rows match days = 4 (Luxor, Dahab), and SELECT requests two columns (city, price)."
-  },
-  {
-    "Question Title": "The folder has no file called missing.txt. Which error does this code raise?",
-    "Code Block": "f = open('missing.txt')\nprint(f.read())",
-    "choices": [
-      {
-        "A": "ValueError"
-      },
-      {
-        "B": "ZeroDivisionError"
-      },
-      {
-        "C": "No error: it prints an empty line"
-      },
-      {
-        "D": "FileNotFoundError"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "files",
-      "FileNotFoundError"
-    ],
-    "Classification": "Files & Errors",
-    "topic": "File Modes & Writing",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Opening a nonexistent file in default read mode ('r') raises FileNotFoundError."
   },
   {
     "Question Title": "What happens when this code runs?",
@@ -789,7 +880,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "write() requires a str argument; passing int 10 raises TypeError."
   },
   {
@@ -819,7 +910,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "int() accepts strings containing base-10 digits, so 'ten' triggers a ValueError."
   },
   {
@@ -850,7 +941,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "int('3.5') raises ValueError because the string contains a decimal point; int(3.5) truncates to 3."
   },
   {
@@ -881,7 +972,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Each of 'hi\\n', 'to\\n', 'me\\n' has length 3 (including '\\n'), so 3 × 3 = 9."
   },
   {
@@ -912,38 +1003,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "rstrip() removes the trailing '\\n' from each file line so print() doesn't emit a double newline."
-  },
-  {
-    "Question Title": "What happens when this code runs?",
-    "Code Block": "print(greet())\n\ndef greet():\n    return 'hi'",
-    "choices": [
-      {
-        "A": "It prints hi"
-      },
-      {
-        "B": "It prints None"
-      },
-      {
-        "C": "It prints greet"
-      },
-      {
-        "D": "An error, because greet is used before it is defined"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "functions",
-      "NameError"
-    ],
-    "Classification": "Functions",
-    "topic": "Function Definition & Calls",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Python executes top to bottom; calling greet() before its def raises NameError."
   },
   {
     "Question Title": "What happens when this code runs?",
@@ -973,7 +1034,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Arguments bind positionally: name = 20, age = 'Ali', so 20 + ' is ' raises TypeError."
   },
   {
@@ -1004,7 +1065,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Passing a list passes a reference; two appends add two 0s, increasing len(nums) from 2 to 4."
   },
   {
@@ -1035,7 +1096,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "f(3) prints 6 and has no return statement, so r is None, printing 6 then None."
   },
   {
@@ -1066,7 +1127,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'Programming' has 3 vowels (o, a, i); 'SKY' has 0 vowels. Prints 3 0."
   },
   {
@@ -1096,7 +1157,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "IMAP syncs and reads messages kept on the mail server; SMTP is used for sending."
   },
   {
@@ -1127,7 +1188,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "HTTPS adds TLS encryption for confidentiality/integrity and verifies the server's identity."
   },
   {
@@ -1158,38 +1219,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "JSON represents data as key-value pairs inside curly braces using double-quoted strings."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "grid = [[1, 5, 2],\n        [7, 0, 3],\n        [4, 4, 9]]\ncount = 0\nfor row in grid:\n    for x in row:\n        if x == 0:\n            break\n        count += 1\nprint(count)",
-    "choices": [
-      {
-        "A": "4"
-      },
-      {
-        "B": "9"
-      },
-      {
-        "C": "8"
-      },
-      {
-        "D": "7"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "nested loops",
-      "break"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Break & Continue",
-    "level": "medium",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Row 0 adds 3, Row 1 adds 1 then breaks at 0 (skipping 0 and 3), Row 2 adds 3. Total = 7."
   },
   {
     "Question Title": "What is the output?",
@@ -1218,7 +1249,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Reassigning i inside the loop body does not affect the next value pulled from range(3): prints 0 1 2."
   },
   {
@@ -1248,7 +1279,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "For a='A', b loops '1','2' (A1 A2); then for a='B', b loops '1','2' (B1 B2)."
   },
   {
@@ -1278,7 +1309,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "i=1 adds 1+2+3=6; i=2 adds 2+4+6=12. Total = 6 + 12 = 18."
   },
   {
@@ -1308,7 +1339,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Rows build '1', '12', and '123' respectively."
   },
   {
@@ -1338,7 +1369,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'python' (6) -> 'ytho' (4) -> 'th' (2). len > 2 is now False, so it prints 'th'."
   },
   {
@@ -1368,7 +1399,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Adds 5 and 8, then stops on sentinel -1 without adding it: 5 + 8 = 13."
   },
   {
@@ -1398,7 +1429,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "K-means takes the unlabeled dataset of feature points and the desired number of clusters k."
   },
   {
@@ -1429,7 +1460,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The number of dimensions equals the number of features per record: 4."
   },
   {
@@ -1459,7 +1490,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Testing on unseen data measures how well the model generalizes rather than memorizes."
   },
   {
@@ -1489,39 +1520,8 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The target output category being predicted (spam / not spam) is the label."
-  },
-  {
-    "Question Title": "Which expression gives the integer (int) value 3?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "6 / 2"
-      },
-      {
-        "B": "3 ** 1.0"
-      },
-      {
-        "C": "int('3.0')"
-      },
-      {
-        "D": "7 // 2"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "operators",
-      "floor division",
-      "int"
-    ],
-    "Classification": "Python Basics",
-    "topic": "Operators & Expressions",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "7 // 2 performs integer floor division yielding int 3. (6 / 2 and 3 ** 1.0 return float 3.0; int('3.0') raises ValueError.)"
   },
   {
     "Question Title": "What is the output?",
@@ -1551,7 +1551,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "In Python, '3' == 3 is False, '3' == '3' is True, and 3 == 3 is True."
   },
   {
@@ -1581,7 +1581,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Everything after # is ignored as a comment, so x stays 5 and print(x * 2) prints 10."
   },
   {
@@ -1611,7 +1611,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "x = y overwrites x with 9, so y = x copies 9 back into y, printing 9 9."
   },
   {
@@ -1641,7 +1641,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Python is case-sensitive; the built-in is lowercase print(), so Print raises NameError."
   },
   {
@@ -1671,7 +1671,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "2total starts with a digit, total-2 has a hyphen, and class is a reserved keyword; total_2 is valid."
   },
   {
@@ -1701,7 +1701,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Binary search requires a sorted list to discard the correct half at each step."
   },
   {
@@ -1732,7 +1732,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'tea' matches price 5; 'cola' is absent so the function returns None."
   },
   {
@@ -1762,7 +1762,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Because `else: return -1` is inside the loop, it checks only index 0: 6 != 4 returns -1; 4 == 4 returns 0."
   },
   {
@@ -1792,7 +1792,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "For 6, A[3]=7 > 6 returns -1 early; for 9, it matches at index 4."
   },
   {
@@ -1822,7 +1822,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'Sara' is in row index 1, column index 1, returning the tuple (1, 1)."
   },
   {
@@ -8555,7 +8555,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Since x = 4 is not greater than 10, the 'No' branch executes: y = 4 + 10 = 14."
   },
   {
@@ -8586,7 +8586,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "In standard flowchart notation, parallelograms represent input and output operations."
   },
   {
@@ -8618,7 +8618,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Two decision diamonds are needed (while n > 0 and if n % 2 == 1), along with two input/output parallelograms (input() and print(total))."
   },
   {
@@ -8650,7 +8650,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Writing pseudocode occurs during Program Design, while fixing bugs after deployment is part of Program Maintenance."
   },
   {
@@ -8681,7 +8681,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "range(2, 5) includes integers from 2 up to 4 (2 <= x < 5), which is identically expressed by both A and B."
   },
   {
@@ -8713,7 +8713,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "90 increments both a and b (since the second if is independent), 75 increments b, and 50 triggers the else branch to increment c."
   },
   {
@@ -8745,7 +8745,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Only '0' (non-empty string) and 5 (non-zero number) are truthy so count is 2, and 'apple' < 'banana' is True lexicographically."
   },
   {
@@ -8777,7 +8777,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Any number divisible by 6 is already divisible by both 2 and 3, so one of the earlier if/elif branches will always execute first, making 'C' unreachable."
   },
   {
@@ -8808,7 +8808,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "temp > 25 is True, rain is False, and temp > 30 is False, so execution enters the inner else block and sets plan to 'park'."
   },
   {
@@ -8840,7 +8840,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The dictionary counts character frequencies in 'banana': {'b': 1, 'a': 3, 'n': 2}, so d['a'] is 3 and len(d) is 3."
   },
   {
@@ -8872,7 +8872,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "append(5) adds 5 to L, sort() sorts L in-place in ascending order to [1, 2, 3, 5], and its length is 4."
   },
   {
@@ -8903,7 +8903,7 @@
     "level": "medium",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "L = 2; i=0 swaps a[0] and a[2] ([12, 15, 10, 11, 15]), and i=1 swaps a[1] and a[3] ([12, 11, 10, 15, 15])."
   },
   {
@@ -8935,7 +8935,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "L[1:5:2] yields [20, 40], L[::-2] steps backward from the end giving [60, 40, 20], and L[-2:] takes the last two items [50, 60]."
   },
   {
@@ -8966,7 +8966,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Python does not support the subtraction operator (-) between two strings, raising a TypeError."
   },
   {
@@ -8998,7 +8998,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "a remains the string '3', so '3' * 4 repeats it to '3333', while int('3') + 4 evaluates to 7."
   },
   {
@@ -9030,7 +9030,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "s[0] is 'E', s[-1] is 'g', and s[3:7] slices indices 3 through 6, yielding 'inee'."
   },
   {
@@ -9062,7 +9062,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "s[::2] takes every second character ('PTO'), s[::-1] reverses the string ('NOHTYP'), and s[1::3] takes indices 1 and 4 ('YO')."
   },
   {
@@ -9094,7 +9094,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Tuple t has 4 elements, set(t) removes the duplicate 3 leaving 3 elements, and slicing a tuple returns a tuple (1, 3)."
   },
   {
@@ -9126,7 +9126,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "range(4) iterates over 0, 1, 2, 3 (omitting 4), producing 6 instead of 10—an off-by-one logical error."
   },
   {
@@ -9158,7 +9158,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "add_bonus appends 5 to the list in-place and returns the updated list [10, 12, 5] along with its new length 3."
   },
   {
@@ -9190,7 +9190,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "check(20) returns 'big', check(7) returns 'medium', and check(3) finishes without a return statement, implicitly returning None."
   },
   {
@@ -9222,7 +9222,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Integers are immutable in Python, so modifying parameter n inside double() leaves x unchanged at 5 while y gets 10."
   },
   {
@@ -9254,7 +9254,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The loop skips the digit '3' via continue, appends 'a', 'b', and 'c', and terminates upon encountering '*' via break."
   },
   {
@@ -9285,7 +9285,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Variable p is referenced in p = p * i before being initialized, raising a NameError."
   },
   {
@@ -9317,7 +9317,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Three temperatures exceed 30 (31, 35, 33) so count is 3, and hot tracks the maximum value which is 35."
   },
   {
@@ -9349,7 +9349,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "range(20, 0, -6) generates 20, 14, 8, and 2, whose sum is 20 + 14 + 8 + 2 = 44."
   },
   {
@@ -9379,7 +9379,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Out of 25 pairs (i, j) in a 5x5 grid, 12 pairs have an odd sum (i + j) % 2 == 1."
   },
   {
@@ -9409,7 +9409,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "word1 has 6 characters and word2 has 5 characters, so the inner loop executes 6 * 5 = 30 times."
   },
   {
@@ -9440,7 +9440,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'banana' contains three 'a's, and for each 'a' the inner loop runs 5 times (for 'apple'), giving 3 * 5 = 15."
   },
   {
@@ -9470,7 +9470,7 @@
     "level": "easy",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "count is overwritten on each iteration; on the final iteration outer = 2 and inner = 1, so count = 2 + 1 = 3."
   },
   {
@@ -9502,7 +9502,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "For each outer i in 1..3, the inner loop repeats str(i) i times, printing '1', '22', and '333' on separate lines."
   },
   {
@@ -9534,7 +9534,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "i starts at 1 (total becomes 1), increments to 3 (total becomes 4), then increments to 5 which terminates the loop."
   },
   {
@@ -9565,7 +9565,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The loop runs 3 times: (x=2, y=9), (x=4, y=8), and (x=6, y=7), after which x < 5 becomes False."
   },
   {
@@ -9596,7 +9596,7 @@
     "level": "medium",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "This implements the Euclidean algorithm to compute GCD(6, 8), which terminates with x = 2."
   },
   {
@@ -9627,7 +9627,7 @@
     "level": "medium",
     "source": "Mid Term Spring 26",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Prepending x % 10 builds s as '0' -> '30' -> '230', stopping when x becomes 1 (since 1 // 10 == 0)."
   },
   {
@@ -9659,7 +9659,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Following the Collatz sequence starting at n = 6 (6 -> 3 -> 10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1) takes 8 iterations before reaching 1."
   },
   {
@@ -9691,7 +9691,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Before swapping, a is 7 and b is 5; tuple assignment swaps them so a becomes 5 and b becomes 7."
   },
   {
@@ -9723,7 +9723,7 @@
     "level": "easy",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "True division 7 / 2 is 3.5, floor division 7 // 2 is 3, and int(-3.9) truncates toward zero to -3."
   },
   {
@@ -9755,7 +9755,7 @@
     "level": "medium",
     "source": "Midterm Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Following operator precedence: (2 ** 3) * 2 = 16, and (10 // 3) % 2 = 3 % 2 = 1, giving 16 + 1 = 17."
   },
   {
@@ -9785,7 +9785,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Flowcharts are visual algorithm representations constructed during the Program Design phase."
   },
   {
@@ -9815,7 +9815,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Windows is an operating system (system software), while both AutoCAD and web browsers are application software."
   },
   {
@@ -9846,7 +9846,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Logical errors do not trigger compiler/interpreter error messages or crashes, making them the hardest to detect."
   },
   {
@@ -9871,7 +9871,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Because separate 'if' statements are used instead of 'elif', x = 6 triggers all three 'if' blocks and x = 4 also triggers the final 'else'."
   },
   {
@@ -9901,7 +9901,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "If X != Y, the first 'if' prints 'well done'; if X == Y, the 'elif' is False and the 'else' also prints 'well done'."
   },
   {
@@ -9931,7 +9931,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Since both conditions use >= and <= and are independent 'if' statements, X = 60 satisfies both and prints 'pass' then 'fail'."
   },
   {
@@ -9962,7 +9962,7 @@
     "level": "medium",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Tracing: x becomes 4 (x==y), then 3 (else of x==z), then z becomes 4 (if x==z). Thus x=3, y=3, z=4, making A, B, and C all True."
   },
   {
@@ -9993,7 +9993,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "d.items() yields (key, value) pairs, and converting it with list() produces a list of tuples: [('chuck', 1)]."
   },
   {
@@ -10024,7 +10024,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "If any element exceeds its successor (A[i] > A[i+1]), check becomes False; otherwise it remains True (ascending order)."
   },
   {
@@ -10055,7 +10055,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "range(0, len(L1) - 1) excludes the last 9 in L1, appending 2, 7, and 9 in the order they appear in L1."
   },
   {
@@ -10086,7 +10086,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "range(3) sums the first 3 elements of M: M[0] + M[1] + M[2] = 1 + 2 + 3 = 6."
   },
   {
@@ -10116,7 +10116,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "y is assigned the literal string 'x+1', so print(y) outputs x+1 without evaluating it."
   },
   {
@@ -10147,7 +10147,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Last char is 'e', s[0:1] is 'H', an empty-range slice s[10:10] is '', and s[1:2] is 'e'."
   },
   {
@@ -10178,7 +10178,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Tuples are immutable, so attempting to modify tpl[0] raises a TypeError."
   },
   {
@@ -10209,7 +10209,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Scanning left-to-right and breaking on the first match finds the first index of x if present, and terminates normally otherwise."
   },
   {
@@ -10240,7 +10240,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "range(5) starts at i = 0, so m = 1 * 0 = 0 on the very first iteration and remains 0."
   },
   {
@@ -10271,7 +10271,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Extracting x % 10 from right to left appends '5', '3', and '2', reversing the digits into '532'."
   },
   {
@@ -10302,7 +10302,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "itersLeft is -3, so itersLeft > 0 is False; ans stays 0 and the print statement outputs '-3+-3=0'."
   },
   {
@@ -10332,7 +10332,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "For positive integers where 105*x == 103*y (e.g., x=103, y=105), x must be smaller than y (x < y)."
   },
   {
@@ -10364,7 +10364,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "23 // 5 is 4 and 23 % 5 / 5 is 3 / 5 = 0.6; 4 + 0.6 == 4.6 evaluates to True."
   },
   {
@@ -10395,7 +10395,7 @@
     "level": "easy",
     "source": "Mid term Fall 24",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "This classic arithmetic swap exchanges the values of n and m without using a temporary variable."
   },
   {
@@ -10425,7 +10425,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Operating systems like Windows, Unix, macOS, and Android are core examples of system software."
   },
   {
@@ -10455,7 +10455,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Python is a high-level programming language; Assembly is low-level, and compilers/interpreters are translators."
   },
   {
@@ -10486,7 +10486,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "An assembler translates low-level assembly mnemonics into binary machine code."
   },
   {
@@ -10517,7 +10517,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'Jan' matches the elif list and prints 'The month of Jan has 31 days.', while 'Dov' matches neither condition."
   },
   {
@@ -10547,7 +10547,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "3 % 7 is 3, so n % 7 != 3 is False; the else branch runs and prints 3 + 7 = 10."
   },
   {
@@ -10578,7 +10578,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "The built-in len() function returns the number of items in a sequence such as a string or list."
   },
   {
@@ -10609,7 +10609,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "In Python, strings are ordered, indexed, immutable sequences (collections) of characters."
   },
   {
@@ -10640,7 +10640,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Because print(p) is outside the loop, only the final value of p (when i = 12, p = 2 * 12 = 24) is printed."
   },
   {
@@ -10671,7 +10671,7 @@
     "level": "medium",
     "source": "Mid Term Fall23",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "2**2 = 4, 2**(2/2) = 2**1.0 = 2.0, so 4 * 2 / 2.0 = 4.0 (None of the above)."
   },
   {
@@ -10703,7 +10703,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Python provides built-in functions float(), int(), and str() for type conversion."
   },
   {
@@ -10734,7 +10734,7 @@
     "level": "easy",
     "source": "Mid Term Fall23",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "'#if' starts with a comment symbol, 'if' is a reserved keyword, and '3if3' starts with a digit — all three are invalid."
   },
   {
@@ -10765,7 +10765,7 @@
     "level": "easy",
     "source": "Midterm Practice Exam",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Creating flowcharts and pseudocode takes place during the Program Design phase of the Program Development Life Cycle."
   },
   {
@@ -10796,7 +10796,7 @@
     "level": "easy",
     "source": "Midterm Practice Exam",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "my_function(10) adds 5 to x and returns 15, which print() directly outputs."
   },
   {
@@ -10827,7 +10827,7 @@
     "level": "easy",
     "source": "Midterm Practice Exam",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Adding an integer (2) and a string ('5') with + is unsupported in Python and raises a TypeError at runtime."
   },
   {
@@ -10858,7 +10858,7 @@
     "level": "easy",
     "source": "Midterm Practice Exam",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "f(x) does not modify the global variable x (and its return value is not assigned to x), so print(x) outputs 4."
   },
   {
@@ -10890,7 +10890,7 @@
     "level": "medium",
     "source": "Midterm Practice Exam",
     "topic_excluded": true,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Each extracted digit (5, then 3, then 2) is prepended to L ('5' -> '35' -> '235'), reconstructing the original number as a string."
   },
   {
@@ -10922,7 +10922,7 @@
     "level": "easy",
     "source": "Midterm Practice Exam",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "2**5 > 5**2 (32 > 25) is True and 3 + 2 >= 2*2 (5 >= 4) is True, so True and True evaluates to True."
   },
   {
@@ -10953,7 +10953,7 @@
     "level": "easy",
     "source": "Midterm Practice Exam",
     "topic_excluded": false,
-    "exam_excluded": false,
+    "exam_excluded": true,
     "brief explanation": "Using a temporary variable z to hold n's initial value before overwriting n with m swaps the values of n and m."
   },
   {
