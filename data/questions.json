@@ -211,6 +211,97 @@
     "brief explanation": "Opening a nonexistent file in default read mode ('r') raises FileNotFoundError."
   },
   {
+    "Question Title": "Table students(id, name) and table enrollments(student_id, course) are linked: student_id holds a student's id. Which query lists each student's name with their course?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = enrollments.course"
+      },
+      {
+        "B": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = students.id"
+      },
+      {
+        "C": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = enrollments.student_id"
+      },
+      {
+        "D": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.name = enrollments.course"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "sql",
+      "join",
+      "foreign key"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "Keys & Joins",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "JOIN matches the primary key students.id to the foreign key enrollments.student_id."
+  },
+  {
+    "Question Title": "Binary search for 5 in the list [8, 3, 12, 5, 20] can give a wrong answer. Why?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The list has an odd number of items"
+      },
+      {
+        "B": "5 is not in the list"
+      },
+      {
+        "C": "The list is not sorted"
+      },
+      {
+        "D": "Binary search only works on strings"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "binary search",
+      "precondition"
+    ],
+    "Classification": "Searching Algorithms",
+    "topic": "Binary Search",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "Binary search requires a sorted list to discard the correct half at each step."
+  },
+  {
+    "Question Title": "Before k-means can start, what must we give it?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The correct label of every point"
+      },
+      {
+        "B": "The final centres of all the clusters"
+      },
+      {
+        "C": "The data set (points and their features) and the number of clusters k"
+      },
+      {
+        "D": "A sorted list of all the points"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "k-means",
+      "unsupervised learning"
+    ],
+    "Classification": "Machine Learning",
+    "topic": "K-Means & Clustering",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "K-means takes the unlabeled dataset of feature points and the desired number of clusters k."
+  },
+  {
     "Question Title": "An LLM reads and writes text as tokens. What is a token?",
     "Code Block": "",
     "choices": [
@@ -239,6 +330,36 @@
     "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "Tokens are short text chunks (words, subwords, or punctuation) that LLMs process."
+  },
+  {
+    "Question Title": "Your phone's mail app shows the messages that are kept on the mail server. Which protocol does it use to read them?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "SMTP"
+      },
+      {
+        "B": "IMAP"
+      },
+      {
+        "C": "DNS"
+      },
+      {
+        "D": "UDP"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "email",
+      "imap"
+    ],
+    "Classification": "How Apps & Web Work",
+    "topic": "Email Protocols",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": true,
+    "brief explanation": "IMAP syncs and reads messages kept on the mail server; SMTP is used for sending."
   },
   {
     "Question Title": "In a very long chat, an AI assistant seems to forget what you told it at the start. What is the most likely reason?",
@@ -635,37 +756,6 @@
     "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "Tuple unpacking sets x = 3, y = 7; y - x is 4 and point[0] * 2 is 6."
-  },
-  {
-    "Question Title": "Table students(id, name) and table enrollments(student_id, course) are linked: student_id holds a student's id. Which query lists each student's name with their course?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = enrollments.course"
-      },
-      {
-        "B": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = students.id"
-      },
-      {
-        "C": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = enrollments.student_id"
-      },
-      {
-        "D": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.name = enrollments.course"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "sql",
-      "join",
-      "foreign key"
-    ],
-    "Classification": "Databases & SQL",
-    "topic": "Keys & Joins",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "JOIN matches the primary key students.id to the foreign key enrollments.student_id."
   },
   {
     "Question Title": "In the table trips, id is the PRIMARY KEY. What happens when this statement runs?",
@@ -1131,36 +1221,6 @@
     "brief explanation": "'Programming' has 3 vowels (o, a, i); 'SKY' has 0 vowels. Prints 3 0."
   },
   {
-    "Question Title": "Your phone's mail app shows the messages that are kept on the mail server. Which protocol does it use to read them?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "SMTP"
-      },
-      {
-        "B": "IMAP"
-      },
-      {
-        "C": "DNS"
-      },
-      {
-        "D": "UDP"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "email",
-      "imap"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Email Protocols",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "IMAP syncs and reads messages kept on the mail server; SMTP is used for sending."
-  },
-  {
     "Question Title": "A website address starts with https instead of http. What does the extra s give you?",
     "Code Block": "",
     "choices": [
@@ -1403,36 +1463,6 @@
     "brief explanation": "Adds 5 and 8, then stops on sentinel -1 without adding it: 5 + 8 = 13."
   },
   {
-    "Question Title": "Before k-means can start, what must we give it?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "The correct label of every point"
-      },
-      {
-        "B": "The final centres of all the clusters"
-      },
-      {
-        "C": "The data set (points and their features) and the number of clusters k"
-      },
-      {
-        "D": "A sorted list of all the points"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "k-means",
-      "unsupervised learning"
-    ],
-    "Classification": "Machine Learning",
-    "topic": "K-Means & Clustering",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "K-means takes the unlabeled dataset of feature points and the desired number of clusters k."
-  },
-  {
     "Question Title": "A data set has 50 students. Each student is described by height, weight, age and shoe size. How many dimensions does the data set have?",
     "Code Block": "",
     "choices": [
@@ -1673,36 +1703,6 @@
     "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "2total starts with a digit, total-2 has a hyphen, and class is a reserved keyword; total_2 is valid."
-  },
-  {
-    "Question Title": "Binary search for 5 in the list [8, 3, 12, 5, 20] can give a wrong answer. Why?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "The list has an odd number of items"
-      },
-      {
-        "B": "5 is not in the list"
-      },
-      {
-        "C": "The list is not sorted"
-      },
-      {
-        "D": "Binary search only works on strings"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "binary search",
-      "precondition"
-    ],
-    "Classification": "Searching Algorithms",
-    "topic": "Binary Search",
-    "level": "easy",
-    "source": "Practice Exam Fall 2026",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "Binary search requires a sorted list to discard the correct half at each step."
   },
   {
     "Question Title": "What is the output?",
