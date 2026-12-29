@@ -1,125 +1,1829 @@
 [
   {
-    "Question Title": "Autonomous drones can take decisions based on:",
+    "Question Title": "An LLM reads and writes text as tokens. What is a token?",
     "Code Block": "",
     "choices": [
       {
-        "A": "remote control"
+        "A": "A small piece of text, such as a word or part of a word"
       },
       {
-        "B": "sensor data"
+        "B": "A password that unlocks the model"
       },
       {
-        "C": "both a and b are true"
+        "C": "One full page of text"
       },
       {
-        "D": "none are true"
+        "D": "A question that the user asks"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "llm",
+      "tokens"
+    ],
+    "Classification": "AI Engineering & Ethics",
+    "topic": "LLM Foundations",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Tokens are short text chunks (words, subwords, or punctuation) that LLMs process."
+  },
+  {
+    "Question Title": "In a very long chat, an AI assistant seems to forget what you told it at the start. What is the most likely reason?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The model deletes old messages to save electricity"
+      },
+      {
+        "B": "The chat is longer than the model's context window"
+      },
+      {
+        "C": "The model was not pre-trained"
+      },
+      {
+        "D": "The internet connection is too slow"
       }
     ],
     "correct choice": "B",
     "Tags": [
-      "drones",
-      "sensors",
-      "autonomy"
+      "llm",
+      "context window"
     ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Fundamentals",
+    "Classification": "AI Engineering & Ethics",
+    "topic": "LLM Foundations",
     "level": "easy",
-    "source": "Final Fall 2025",
+    "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
     "exam_excluded": false,
-    "brief explanation": "Autonomous drones rely on onboard sensor data rather than manual remote control."
+    "brief explanation": "Once conversation length exceeds the context window, earlier tokens fall outside what the model sees."
   },
   {
-    "Question Title": "Which unit retrieves data in advance in the CPU?",
+    "Question Title": "Which stage of building an LLM is described here: \"The model reads an enormous amount of text and code to learn language and facts.\"",
     "Code Block": "",
     "choices": [
       {
-        "A": "Decode unit"
+        "A": "Pre-training"
       },
       {
-        "B": "Arithmetic unit"
+        "B": "Fine-tuning"
       },
       {
-        "C": "Control unit"
+        "C": "Alignment"
       },
       {
-        "D": "Prefetch unit"
+        "D": "Testing"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "llm",
+      "pre-training"
+    ],
+    "Classification": "AI Engineering & Ethics",
+    "topic": "LLM Foundations",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Pre-training exposes the model to massive text and code corpora to learn language patterns and facts."
+  },
+  {
+    "Question Title": "A flowchart has a step that asks \"Is X greater than Y?\" and then goes one way for Yes and another way for No. Which shape is used for this step?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Diamond"
+      },
+      {
+        "B": "Parallelogram"
+      },
+      {
+        "C": "Rectangle"
+      },
+      {
+        "D": "Oval"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "flowchart",
+      "decision"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Flowcharts",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Yes/No decision branches are represented by a diamond shape in flowcharts."
+  },
+  {
+    "Question Title": "A team has finished writing a program. They now run it with many different inputs to find and fix mistakes before giving it to users. Which phase of the program development life cycle is this?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Problem analysis"
+      },
+      {
+        "B": "Debugging and testing"
+      },
+      {
+        "C": "Program design"
+      },
+      {
+        "D": "Maintenance"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "pdlc",
+      "debugging",
+      "testing"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "PDLC & Programming Languages",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Running the completed code with many inputs to find and fix errors before release is Debugging and Testing."
+  },
+  {
+    "Question Title": "A developer uses an IDE (Integrated Development Environment). What does the IDE help them do?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Make the processor run faster"
+      },
+      {
+        "B": "Keep the computer connected to the internet"
+      },
+      {
+        "C": "Write the program and find and correct its errors"
+      },
+      {
+        "D": "Store the program's data permanently on the disk"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "ide",
+      "tools"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "PDLC & Programming Languages",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "An IDE integrates code editing, running, and debugging tools to help write programs and fix errors."
+  },
+  {
+    "Question Title": "What does this pseudocode print for any whole number n >= 1?",
+    "Code Block": "READ n\nSET f = 1\nSET i = 1\nWHILE i <= n DO\n    SET f = f * i\n    SET i = i + 1\nEND WHILE\nPRINT f",
+    "choices": [
+      {
+        "A": "The sum 1 + 2 + ... + n"
+      },
+      {
+        "B": "2 multiplied by itself n times"
+      },
+      {
+        "C": "The product 1 × 2 × ... × n"
+      },
+      {
+        "D": "The number n itself"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "pseudocode",
+      "factorial",
+      "while loop"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "PDLC & Programming Languages",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Starting from f = 1 and multiplying by i = 1, 2, ..., n computes the factorial 1 × 2 × ... × n."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "a = True\nb = False\nprint(not a or b, not (a and b))",
+    "choices": [
+      {
+        "A": "True True"
+      },
+      {
+        "B": "False False"
+      },
+      {
+        "C": "False True"
+      },
+      {
+        "D": "True False"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "boolean logic",
+      "operators"
+    ],
+    "Classification": "Conditionals",
+    "topic": "Boolean Logic",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "not True or False is False; not (True and False) is not False = True."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "x = 7\nif x % 2 == 0:\n    if x > 5:\n        print('A')\n    else:\n        print('B')\nelse:\n    if x > 5:\n        print('C')\n    else:\n        print('D')",
+    "choices": [
+      {
+        "A": "A"
+      },
+      {
+        "B": "B"
+      },
+      {
+        "C": "C"
+      },
+      {
+        "D": "D"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "nested conditionals",
+      "modulo"
+    ],
+    "Classification": "Conditionals",
+    "topic": "Nested Conditionals",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "7 % 2 == 0 is False (enters outer else), and 7 > 5 is True, so it prints C."
+  },
+  {
+    "Question Title": "A phone book keeps a list of numbers for each person. What is the output?",
+    "Code Block": "book = {'Ali': ['010', '012'], 'Mona': ['011']}\nbook['Mona'].append('015')\nprint(len(book['Mona']), book['Ali'][1])",
+    "choices": [
+      {
+        "A": "1 012"
+      },
+      {
+        "B": "2 010"
+      },
+      {
+        "C": "2 012"
+      },
+      {
+        "D": "3 012"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "dictionaries",
+      "lists"
+    ],
+    "Classification": "Data Structures",
+    "topic": "Dictionaries",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Mona's list becomes ['011', '015'] (len 2), and book['Ali'][1] is '012'."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "d = {'a': 1, 'b': 2}\nprint('a' in d, 1 in d)",
+    "choices": [
+      {
+        "A": "True True"
+      },
+      {
+        "B": "False True"
+      },
+      {
+        "C": "False False"
+      },
+      {
+        "D": "True False"
       }
     ],
     "correct choice": "D",
     "Tags": [
-      "CPU",
-      "prefetch unit"
+      "dictionaries",
+      "in operator"
     ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
+    "Classification": "Data Structures",
+    "topic": "Dictionaries",
     "level": "easy",
-    "source": "Final Fall 2025",
+    "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
     "exam_excluded": false,
-    "brief explanation": "The prefetch unit fetches upcoming instructions/data into the CPU ahead of execution."
+    "brief explanation": "The `in` operator checks dictionary keys only: 'a' is a key (True), 1 is a value (False)."
   },
   {
-    "Question Title": "What is an expansion slot used for?",
-    "Code Block": "",
+    "Question Title": "What is the output?",
+    "Code Block": "a = [3, 1, 2]\nb = sorted(a)\na.append(0)\nprint(a, b)",
     "choices": [
       {
-        "A": "Cooling the system"
+        "A": "[3, 1, 2, 0] [1, 2, 3]"
       },
       {
-        "B": "Adding additional hardware capabilities"
+        "B": "[1, 2, 3, 0] [1, 2, 3]"
       },
       {
-        "C": "Increasing power supply"
+        "C": "[3, 1, 2, 0] [0, 1, 2, 3]"
       },
       {
-        "D": "Storing data"
+        "D": "[0, 1, 2, 3] [0, 1, 2, 3]"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "lists",
+      "sorted",
+      "append"
+    ],
+    "Classification": "Data Structures",
+    "topic": "Lists",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "sorted(a) returns a new sorted list leaving a unchanged; appending 0 to a does not affect b."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(a)",
+    "choices": [
+      {
+        "A": "[1, 2, 3]"
+      },
+      {
+        "B": "[1, 2, 3, 4]"
+      },
+      {
+        "C": "[4, 1, 2, 3]"
+      },
+      {
+        "D": "[1, 2, 3, [4]]"
       }
     ],
     "correct choice": "B",
     "Tags": [
-      "hardware",
-      "motherboard",
-      "expansion slot"
+      "lists",
+      "aliasing",
+      "mutability"
     ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
+    "Classification": "Data Structures",
+    "topic": "Lists",
     "level": "easy",
-    "source": "Final Fall 2025",
+    "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
     "exam_excluded": false,
-    "brief explanation": "Expansion slots allow installing cards (GPU, network, sound) to extend hardware capabilities."
+    "brief explanation": "b = a aliases the same list object, so b.append(4) mutates a as well."
   },
   {
-    "Question Title": "What does the GPU primarily handle?",
-    "Code Block": "",
+    "Question Title": "What is the output?",
+    "Code Block": "w = 'concatenate'\nprint('cat' in w, 'Cat' in w, 'tea' in w)",
     "choices": [
       {
-        "A": "Data storage"
+        "A": "True True False"
       },
       {
-        "B": "Image and video processing"
+        "B": "True False True"
       },
       {
-        "C": "CPU instructions"
+        "C": "False False False"
       },
       {
-        "D": "Motherboard connections"
+        "D": "True False False"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "strings",
+      "in operator"
+    ],
+    "Classification": "Data Structures",
+    "topic": "Strings",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "'cat' is in 'concatenate' (True); 'Cat' fails case-sensitivity (False); 'tea' is not contiguous (False)."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "msg = 'banana'\nprint(msg.count('a'), msg.replace('an', 'AN'))",
+    "choices": [
+      {
+        "A": "3 bANana"
+      },
+      {
+        "B": "3 bANANa"
+      },
+      {
+        "C": "2 bANANa"
+      },
+      {
+        "D": "3 banana"
       }
     ],
     "correct choice": "B",
     "Tags": [
-      "GPU",
-      "hardware"
+      "strings",
+      "count",
+      "replace"
     ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
+    "Classification": "Data Structures",
+    "topic": "Strings",
     "level": "easy",
-    "source": "Final Fall 2025",
+    "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
     "exam_excluded": false,
-    "brief explanation": "GPUs specialize in parallel graphics, image, and video processing."
+    "brief explanation": "'banana' has 3 'a's, and replace('an', 'AN') replaces both occurrences yielding 'bANANa'."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "s = '  Hello World  '\nt = s.strip()\nprint(len(t), t.lower().startswith('hello'))",
+    "choices": [
+      {
+        "A": "15 True"
+      },
+      {
+        "B": "11 False"
+      },
+      {
+        "C": "15 False"
+      },
+      {
+        "D": "11 True"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "strings",
+      "strip",
+      "startswith"
+    ],
+    "Classification": "Data Structures",
+    "topic": "Strings",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "strip() yields 'Hello World' (length 11); lower().startswith('hello') is True."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "point = (3, 7)\nx, y = point\nprint(y - x, point[0] * 2)",
+    "choices": [
+      {
+        "A": "-4 6"
+      },
+      {
+        "B": "4 6"
+      },
+      {
+        "C": "4 14"
+      },
+      {
+        "D": "Error"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "tuples",
+      "unpacking"
+    ],
+    "Classification": "Data Structures",
+    "topic": "Tuples",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Tuple unpacking sets x = 3, y = 7; y - x is 4 and point[0] * 2 is 6."
+  },
+  {
+    "Question Title": "Table students(id, name) and table enrollments(student_id, course) are linked: student_id holds a student's id. Which query lists each student's name with their course?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = enrollments.course"
+      },
+      {
+        "B": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = students.id"
+      },
+      {
+        "C": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.id = enrollments.student_id"
+      },
+      {
+        "D": "SELECT students.name, enrollments.course\nFROM students JOIN enrollments\nON students.name = enrollments.course"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "sql",
+      "join",
+      "foreign key"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "Keys & Joins",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "JOIN matches the primary key students.id to the foreign key enrollments.student_id."
+  },
+  {
+    "Question Title": "In the table trips, id is the PRIMARY KEY. What happens when this statement runs?",
+    "Code Block": "Table trips:\nid | city   | days | price\n1  | Cairo  | 3    | 900\n2  | Aswan  | 5    | 2500\n3  | Luxor  | 4    | 1800\n4  | Siwa   | 6    | 3000\n5  | Dahab  | 4    | 1500\n\nINSERT INTO trips VALUES (3, 'Alex', 2, 600);",
+    "choices": [
+      {
+        "A": "Luxor is replaced by Alex"
+      },
+      {
+        "B": "It fails, because a row with id 3 already exists"
+      },
+      {
+        "C": "A second row with id 3 is added"
+      },
+      {
+        "D": "The new row gets id 6 automatically"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "sql",
+      "primary key",
+      "constraint"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "Keys & Joins",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Primary keys enforce uniqueness; inserting duplicate id 3 fails with a constraint error."
+  },
+  {
+    "Question Title": "In a relational database table, what is another name for a column?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "A record"
+      },
+      {
+        "B": "A table"
+      },
+      {
+        "C": "A query"
+      },
+      {
+        "D": "An attribute"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "databases",
+      "relational model"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "Relational Concepts",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "In relational terminology, a column is an attribute, a row is a tuple/record, and a table is a relation."
+  },
+  {
+    "Question Title": "These two statements run one after the other. What does the second one return?",
+    "Code Block": "Table trips:\nid | city   | days | price\n1  | Cairo  | 3    | 900\n2  | Aswan  | 5    | 2500\n3  | Luxor  | 4    | 1800\n4  | Siwa   | 6    | 3000\n5  | Dahab  | 4    | 1500\n\nUPDATE trips SET price = price + 100\nWHERE city = 'Luxor';\nSELECT price FROM trips WHERE id = 3;",
+    "choices": [
+      {
+        "A": "1800"
+      },
+      {
+        "B": "1900"
+      },
+      {
+        "C": "100"
+      },
+      {
+        "D": "2000"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "sql",
+      "update",
+      "select"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "SQL & CRUD",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Row id=3 is Luxor (1800); adding 100 updates its price to 1900."
+  },
+  {
+    "Question Title": "What does the second statement return?",
+    "Code Block": "Table trips:\nid | city   | days | price\n1  | Cairo  | 3    | 900\n2  | Aswan  | 5    | 2500\n3  | Luxor  | 4    | 1800\n4  | Siwa   | 6    | 3000\n5  | Dahab  | 4    | 1500\n\nDELETE FROM trips WHERE days < 4;\nSELECT COUNT(*) FROM trips;",
+    "choices": [
+      {
+        "A": "1"
+      },
+      {
+        "B": "5"
+      },
+      {
+        "C": "0"
+      },
+      {
+        "D": "4"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "sql",
+      "delete",
+      "count"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "SQL & CRUD",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Only Cairo has days < 4 (3), so deleting it leaves 4 rows."
+  },
+  {
+    "Question Title": "What does the second statement return?",
+    "Code Block": "Table trips:\nid | city   | days | price\n1  | Cairo  | 3    | 900\n2  | Aswan  | 5    | 2500\n3  | Luxor  | 4    | 1800\n4  | Siwa   | 6    | 3000\n5  | Dahab  | 4    | 1500\n\nINSERT INTO trips VALUES (6, 'Fayoum', 2, 700);\nSELECT city FROM trips WHERE price < 1000;",
+    "choices": [
+      {
+        "A": "Cairo, Fayoum"
+      },
+      {
+        "B": "Cairo"
+      },
+      {
+        "C": "Fayoum"
+      },
+      {
+        "D": "Cairo, Fayoum, Dahab"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "sql",
+      "insert",
+      "where"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "SQL & CRUD",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "After inserting Fayoum (700), both Cairo (900) and Fayoum (700) have price < 1000."
+  },
+  {
+    "Question Title": "How many rows and columns does this query return?",
+    "Code Block": "Table trips:\nid | city   | days | price\n1  | Cairo  | 3    | 900\n2  | Aswan  | 5    | 2500\n3  | Luxor  | 4    | 1800\n4  | Siwa   | 6    | 3000\n5  | Dahab  | 4    | 1500\n\nSELECT city, price FROM trips\nWHERE days = 4;",
+    "choices": [
+      {
+        "A": "2 rows, 4 columns"
+      },
+      {
+        "B": "5 rows, 2 columns"
+      },
+      {
+        "C": "1 row, 2 columns"
+      },
+      {
+        "D": "2 rows, 2 columns"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "sql",
+      "select",
+      "where"
+    ],
+    "Classification": "Databases & SQL",
+    "topic": "SQL & CRUD",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Two rows match days = 4 (Luxor, Dahab), and SELECT requests two columns (city, price)."
+  },
+  {
+    "Question Title": "The folder has no file called missing.txt. Which error does this code raise?",
+    "Code Block": "f = open('missing.txt')\nprint(f.read())",
+    "choices": [
+      {
+        "A": "ValueError"
+      },
+      {
+        "B": "ZeroDivisionError"
+      },
+      {
+        "C": "No error: it prints an empty line"
+      },
+      {
+        "D": "FileNotFoundError"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "files",
+      "FileNotFoundError"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "File Modes & Writing",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Opening a nonexistent file in default read mode ('r') raises FileNotFoundError."
+  },
+  {
+    "Question Title": "What happens when this code runs?",
+    "Code Block": "f = open('out.txt', 'w')\nf.write(10)\nf.close()",
+    "choices": [
+      {
+        "A": "A TypeError, because write() needs a string"
+      },
+      {
+        "B": "The file now holds the text 10"
+      },
+      {
+        "C": "The file now holds 10 empty lines"
+      },
+      {
+        "D": "Nothing: the file stays empty and there is no error"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "files",
+      "write",
+      "TypeError"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "File Modes & Writing",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "write() requires a str argument; passing int 10 raises TypeError."
+  },
+  {
+    "Question Title": "A program reads a name and then an age. The user types Ali and then ten. Python stops and shows:\nline 2: ValueError: invalid literal for int() with base 10: 'ten'\nWhat does this message tell you?",
+    "Code Block": "name = input()\nage = int(input())\nprint(name, age + 1)",
+    "choices": [
+      {
+        "A": "The variable name age is not allowed"
+      },
+      {
+        "B": "print() cannot show two values"
+      },
+      {
+        "C": "int() could not turn the text 'ten' into a number"
+      },
+      {
+        "D": "The name must be typed in capitals"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "exceptions",
+      "ValueError"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "Python Exceptions",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "int() accepts strings containing base-10 digits, so 'ten' triggers a ValueError."
+  },
+  {
+    "Question Title": "Which of these raises a ValueError?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "int('3.5')"
+      },
+      {
+        "B": "int(3.5)"
+      },
+      {
+        "C": "float('3.5')"
+      },
+      {
+        "D": "int('35')"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "exceptions",
+      "ValueError",
+      "type conversion"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "Python Exceptions",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "int('3.5') raises ValueError because the string contains a decimal point; int(3.5) truncates to 3."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "f = open('t.txt', 'w')\nfor w in ['hi', 'to', 'me']:\n    f.write(w + '\\n')\nf.close()\nprint(len(open('t.txt').read()))",
+    "choices": [
+      {
+        "A": "9"
+      },
+      {
+        "B": "6"
+      },
+      {
+        "C": "3"
+      },
+      {
+        "D": "8"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "files",
+      "newline",
+      "read"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "Reading Files",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Each of 'hi\\n', 'to\\n', 'me\\n' has length 3 (including '\\n'), so 3 × 3 = 9."
+  },
+  {
+    "Question Title": "The file colors.txt has three lines: red, green and blue. Which code prints the three colours with no empty lines between them?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "for line in open('colors.txt'):\n    print(line)"
+      },
+      {
+        "B": "print(open('colors.txt'))"
+      },
+      {
+        "C": "for line in open('colors.txt'):\n    print(line + '\\n')"
+      },
+      {
+        "D": "for line in open('colors.txt'):\n    print(line.rstrip())"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "files",
+      "rstrip",
+      "newline"
+    ],
+    "Classification": "Files & Errors",
+    "topic": "Reading Files",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "rstrip() removes the trailing '\\n' from each file line so print() doesn't emit a double newline."
+  },
+  {
+    "Question Title": "What happens when this code runs?",
+    "Code Block": "print(greet())\n\ndef greet():\n    return 'hi'",
+    "choices": [
+      {
+        "A": "It prints hi"
+      },
+      {
+        "B": "It prints None"
+      },
+      {
+        "C": "It prints greet"
+      },
+      {
+        "D": "An error, because greet is used before it is defined"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "functions",
+      "NameError"
+    ],
+    "Classification": "Functions",
+    "topic": "Function Definition & Calls",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Python executes top to bottom; calling greet() before its def raises NameError."
+  },
+  {
+    "Question Title": "What happens when this code runs?",
+    "Code Block": "def describe(name, age):\n    return name + ' is ' + str(age)\n\nprint(describe(20, 'Ali'))",
+    "choices": [
+      {
+        "A": "An error, because 20 + ' is ' adds an int to a str"
+      },
+      {
+        "B": "It prints Ali is 20"
+      },
+      {
+        "C": "It prints 20 is Ali"
+      },
+      {
+        "D": "It prints Ali20"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "functions",
+      "TypeError",
+      "positional arguments"
+    ],
+    "Classification": "Functions",
+    "topic": "Parameters & Arguments",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Arguments bind positionally: name = 20, age = 'Ali', so 20 + ' is ' raises TypeError."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "def add_item(lst):\n    lst.append(0)\n\nnums = [1, 2]\nadd_item(nums)\nadd_item(nums)\nprint(len(nums))",
+    "choices": [
+      {
+        "A": "2"
+      },
+      {
+        "B": "3"
+      },
+      {
+        "C": "4"
+      },
+      {
+        "D": "6"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "functions",
+      "lists",
+      "mutability"
+    ],
+    "Classification": "Functions",
+    "topic": "Parameters & Arguments",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Passing a list passes a reference; two appends add two 0s, increasing len(nums) from 2 to 4."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "def f(x):\n    print(x * 2)\n\nr = f(3)\nprint(r)",
+    "choices": [
+      {
+        "A": "6\n6"
+      },
+      {
+        "B": "None"
+      },
+      {
+        "C": "6\nNone"
+      },
+      {
+        "D": "6"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "functions",
+      "return",
+      "None"
+    ],
+    "Classification": "Functions",
+    "topic": "Return Values",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "f(3) prints 6 and has no return statement, so r is None, printing 6 then None."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "def count_vowels(word):\n    c = 0\n    for ch in word:\n        if ch in 'aeiou':\n            c += 1\n    return c\n\nprint(count_vowels('Programming'), count_vowels('SKY'))",
+    "choices": [
+      {
+        "A": "4 0"
+      },
+      {
+        "B": "3 1"
+      },
+      {
+        "C": "2 0"
+      },
+      {
+        "D": "3 0"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "functions",
+      "strings",
+      "loops"
+    ],
+    "Classification": "Functions",
+    "topic": "Return Values",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "'Programming' has 3 vowels (o, a, i); 'SKY' has 0 vowels. Prints 3 0."
+  },
+  {
+    "Question Title": "Your phone's mail app shows the messages that are kept on the mail server. Which protocol does it use to read them?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "SMTP"
+      },
+      {
+        "B": "IMAP"
+      },
+      {
+        "C": "DNS"
+      },
+      {
+        "D": "UDP"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "email",
+      "imap"
+    ],
+    "Classification": "How Apps & Web Work",
+    "topic": "Email Protocols",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "IMAP syncs and reads messages kept on the mail server; SMTP is used for sending."
+  },
+  {
+    "Question Title": "A website address starts with https instead of http. What does the extra s give you?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The page loads from a faster server"
+      },
+      {
+        "B": "The traffic is encrypted and the server is verified"
+      },
+      {
+        "C": "The page can only be opened on a phone"
+      },
+      {
+        "D": "The site uses UDP instead of TCP"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "https",
+      "tls",
+      "security"
+    ],
+    "Classification": "How Apps & Web Work",
+    "topic": "Web, URLs & HTTP",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "HTTPS adds TLS encryption for confidentiality/integrity and verifies the server's identity."
+  },
+  {
+    "Question Title": "A weather app calls a REST API. Which reply is written in JSON?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "<city>Alexandria</city><temp>19</temp>"
+      },
+      {
+        "B": "SELECT temp FROM weather WHERE city = 'Alexandria'"
+      },
+      {
+        "C": "{\"city\": \"Alexandria\", \"temp\": 19}"
+      },
+      {
+        "D": "city = Alexandria; temp = 19"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "json",
+      "rest api",
+      "mobile"
+    ],
+    "Classification": "How Apps & Web Work",
+    "topic": "Web, URLs & HTTP",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "JSON represents data as key-value pairs inside curly braces using double-quoted strings."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "grid = [[1, 5, 2],\n        [7, 0, 3],\n        [4, 4, 9]]\ncount = 0\nfor row in grid:\n    for x in row:\n        if x == 0:\n            break\n        count += 1\nprint(count)",
+    "choices": [
+      {
+        "A": "4"
+      },
+      {
+        "B": "9"
+      },
+      {
+        "C": "8"
+      },
+      {
+        "D": "7"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "nested loops",
+      "break"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "Break & Continue",
+    "level": "medium",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Row 0 adds 3, Row 1 adds 1 then breaks at 0 (skipping 0 and 3), Row 2 adds 3. Total = 7."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "for i in range(3):\n    print(i, end=' ')\n    i = 10",
+    "choices": [
+      {
+        "A": "0"
+      },
+      {
+        "B": "0 1 2"
+      },
+      {
+        "C": "0 10"
+      },
+      {
+        "D": "0 11 12"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "for loop",
+      "range"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "For Loops",
+    "level": "medium",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Reassigning i inside the loop body does not affect the next value pulled from range(3): prints 0 1 2."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "for a in 'AB':\n    for b in '12':\n        print(a + b, end=' ')",
+    "choices": [
+      {
+        "A": "A1 B1 A2 B2"
+      },
+      {
+        "B": "A1 B2"
+      },
+      {
+        "C": "A1 A2 B1 B2"
+      },
+      {
+        "D": "AB 12"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "nested loops",
+      "strings"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "Nested Loops",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "For a='A', b loops '1','2' (A1 A2); then for a='B', b loops '1','2' (B1 B2)."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "total = 0\nfor i in range(1, 3):\n    for j in range(1, 4):\n        total += i * j\nprint(total)",
+    "choices": [
+      {
+        "A": "12"
+      },
+      {
+        "B": "18"
+      },
+      {
+        "C": "6"
+      },
+      {
+        "D": "9"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "nested loops",
+      "range"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "Nested Loops",
+    "level": "medium",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "i=1 adds 1+2+3=6; i=2 adds 2+4+6=12. Total = 6 + 12 = 18."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "for i in range(1, 4):\n    line = ''\n    for j in range(1, i + 1):\n        line += str(j)\n    print(line)",
+    "choices": [
+      {
+        "A": "1\n12\n123"
+      },
+      {
+        "B": "1\n22\n333"
+      },
+      {
+        "C": "123\n12\n1"
+      },
+      {
+        "D": "1\n2\n3"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "nested loops",
+      "patterns"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "Nested Loops",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Rows build '1', '12', and '123' respectively."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "word = 'python'\nwhile len(word) > 2:\n    word = word[1:-1]\nprint(word)",
+    "choices": [
+      {
+        "A": "th"
+      },
+      {
+        "B": "yt"
+      },
+      {
+        "C": "ytho"
+      },
+      {
+        "D": "p"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "while loop",
+      "slicing"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "While Loops",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "'python' (6) -> 'ytho' (4) -> 'th' (2). len > 2 is now False, so it prints 'th'."
+  },
+  {
+    "Question Title": "The user types 5, then 8, then -1. What is the output?",
+    "Code Block": "total = 0\nx = int(input())\nwhile x != -1:\n    total += x\n    x = int(input())\nprint(total)",
+    "choices": [
+      {
+        "A": "12"
+      },
+      {
+        "B": "13"
+      },
+      {
+        "C": "5"
+      },
+      {
+        "D": "18"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "while loop",
+      "sentinel"
+    ],
+    "Classification": "Loops & Iteration",
+    "topic": "While Loops",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Adds 5 and 8, then stops on sentinel -1 without adding it: 5 + 8 = 13."
+  },
+  {
+    "Question Title": "Before k-means can start, what must we give it?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The correct label of every point"
+      },
+      {
+        "B": "The final centres of all the clusters"
+      },
+      {
+        "C": "The data set (points and their features) and the number of clusters k"
+      },
+      {
+        "D": "A sorted list of all the points"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "k-means",
+      "unsupervised learning"
+    ],
+    "Classification": "Machine Learning",
+    "topic": "K-Means & Clustering",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "K-means takes the unlabeled dataset of feature points and the desired number of clusters k."
+  },
+  {
+    "Question Title": "A data set has 50 students. Each student is described by height, weight, age and shoe size. How many dimensions does the data set have?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "4"
+      },
+      {
+        "B": "50"
+      },
+      {
+        "C": "200"
+      },
+      {
+        "D": "54"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "machine learning",
+      "features",
+      "dimensions"
+    ],
+    "Classification": "Machine Learning",
+    "topic": "ML Fundamentals",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "The number of dimensions equals the number of features per record: 4."
+  },
+  {
+    "Question Title": "A model is trained on 10,000 labelled photos. Why is it then tested on a different set of photos?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "To make the training faster"
+      },
+      {
+        "B": "To add more labels to the training photos"
+      },
+      {
+        "C": "Because each photo can only be used once by a computer"
+      },
+      {
+        "D": "To check how well it works on data it has never seen"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "machine learning",
+      "train-test split"
+    ],
+    "Classification": "Machine Learning",
+    "topic": "Supervised Learning",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Testing on unseen data measures how well the model generalizes rather than memorizes."
+  },
+  {
+    "Question Title": "A program learns to mark e-mails as spam or not spam. Each training e-mail has its number of links, its number of words and the mark spam/not spam. Which of these is the label?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The number of links"
+      },
+      {
+        "B": "The mark spam / not spam"
+      },
+      {
+        "C": "The number of words"
+      },
+      {
+        "D": "The number of e-mails"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "supervised learning",
+      "label"
+    ],
+    "Classification": "Machine Learning",
+    "topic": "Supervised Learning",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "The target output category being predicted (spam / not spam) is the label."
+  },
+  {
+    "Question Title": "Which expression gives the integer (int) value 3?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "6 / 2"
+      },
+      {
+        "B": "3 ** 1.0"
+      },
+      {
+        "C": "int('3.0')"
+      },
+      {
+        "D": "7 // 2"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "operators",
+      "floor division",
+      "int"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Operators & Expressions",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "7 // 2 performs integer floor division yielding int 3. (6 / 2 and 3 ** 1.0 return float 3.0; int('3.0') raises ValueError.)"
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "a = '3'\nb = 3\nprint(a == b, a == str(b), int(a) == b)",
+    "choices": [
+      {
+        "A": "True True True"
+      },
+      {
+        "B": "False True True"
+      },
+      {
+        "C": "False False True"
+      },
+      {
+        "D": "True False False"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "types",
+      "conversion",
+      "comparison"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Types, Input & Formatting",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "In Python, '3' == 3 is False, '3' == '3' is True, and 3 == 3 is True."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "x = 5   # x = 10\n# x = x + 1\nprint(x * 2)   # prints 20",
+    "choices": [
+      {
+        "A": "10"
+      },
+      {
+        "B": "20"
+      },
+      {
+        "C": "22"
+      },
+      {
+        "D": "12"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "comments",
+      "variables"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Variables & Naming",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Everything after # is ignored as a comment, so x stays 5 and print(x * 2) prints 10."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "x = 4\ny = 9\nx = y\ny = x\nprint(x, y)",
+    "choices": [
+      {
+        "A": "9 4"
+      },
+      {
+        "B": "4 9"
+      },
+      {
+        "C": "9 9"
+      },
+      {
+        "D": "4 4"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "assignment",
+      "variables"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Variables & Naming",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "x = y overwrites x with 9, so y = x copies 9 back into y, printing 9 9."
+  },
+  {
+    "Question Title": "What happens when this line runs?",
+    "Code Block": "Print('Hello')",
+    "choices": [
+      {
+        "A": "It prints Hello"
+      },
+      {
+        "B": "It prints Print('Hello')"
+      },
+      {
+        "C": "It prints hello"
+      },
+      {
+        "D": "An error, because Python is case-sensitive"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "case sensitivity",
+      "NameError"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Variables & Naming",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Python is case-sensitive; the built-in is lowercase print(), so Print raises NameError."
+  },
+  {
+    "Question Title": "Which of these is a valid Python variable name?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "2total"
+      },
+      {
+        "B": "total-2"
+      },
+      {
+        "C": "class"
+      },
+      {
+        "D": "total_2"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "variables",
+      "naming rules"
+    ],
+    "Classification": "Python Basics",
+    "topic": "Variables & Naming",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "2total starts with a digit, total-2 has a hyphen, and class is a reserved keyword; total_2 is valid."
+  },
+  {
+    "Question Title": "Binary search for 5 in the list [8, 3, 12, 5, 20] can give a wrong answer. Why?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "The list has an odd number of items"
+      },
+      {
+        "B": "5 is not in the list"
+      },
+      {
+        "C": "The list is not sorted"
+      },
+      {
+        "D": "Binary search only works on strings"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "binary search",
+      "precondition"
+    ],
+    "Classification": "Searching Algorithms",
+    "topic": "Binary Search",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Binary search requires a sorted list to discard the correct half at each step."
+  },
+  {
+    "Question Title": "What is the output?",
+    "Code Block": "def cost(menu, item):\n    for name, price in menu:\n        if name == item:\n            return price\n    return None\n\nmenu = [('tea', 5), ('coffee', 12), ('juice', 9)]\nprint(cost(menu, 'tea'), cost(menu, 'cola'))",
+    "choices": [
+      {
+        "A": "5 None"
+      },
+      {
+        "B": "5 -1"
+      },
+      {
+        "C": "0 None"
+      },
+      {
+        "D": "tea None"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "linear search",
+      "tuples",
+      "functions"
+    ],
+    "Classification": "Searching Algorithms",
+    "topic": "Linear Search",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "'tea' matches price 5; 'cola' is absent so the function returns None."
+  },
+  {
+    "Question Title": "This search has a bug. What is the output?",
+    "Code Block": "def find(A, x):\n    for i in range(len(A)):\n        if A[i] == x:\n            return i\n        else:\n            return -1\n\nprint(find([4, 8, 6], 6), find([4, 8, 6], 4))",
+    "choices": [
+      {
+        "A": "2 0"
+      },
+      {
+        "B": "-1 -1"
+      },
+      {
+        "C": "-1 0"
+      },
+      {
+        "D": "2 -1"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "linear search",
+      "debugging"
+    ],
+    "Classification": "Searching Algorithms",
+    "topic": "Linear Search",
+    "level": "medium",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Because `else: return -1` is inside the loop, it checks only index 0: 6 != 4 returns -1; 4 == 4 returns 0."
+  },
+  {
+    "Question Title": "This linear search works on a sorted list. What is the output?",
+    "Code Block": "def search_sorted(A, x):\n    for i in range(len(A)):\n        if A[i] == x:\n            return i\n        if A[i] > x:\n            return -1\n    return -1\n\nA = [1, 3, 5, 7, 9]\nprint(search_sorted(A, 6), search_sorted(A, 9))",
+    "choices": [
+      {
+        "A": "-1 5"
+      },
+      {
+        "B": "-1 4"
+      },
+      {
+        "C": "3 4"
+      },
+      {
+        "D": "-1 -1"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "linear search",
+      "sorted list"
+    ],
+    "Classification": "Searching Algorithms",
+    "topic": "Linear Search",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "For 6, A[3]=7 > 6 returns -1 early; for 9, it matches at index 4."
+  },
+  {
+    "Question Title": "Students sit in a hall stored as a list of rows. What is the output?",
+    "Code Block": "def find_seat(hall, name):\n    for r in range(len(hall)):\n        for c in range(len(hall[r])):\n            if hall[r][c] == name:\n                return r, c\n    return None\n\nhall = [['Ali', 'Mona'], ['Omar', 'Sara']]\nprint(find_seat(hall, 'Sara'))",
+    "choices": [
+      {
+        "A": "(1, 1)"
+      },
+      {
+        "B": "(2, 2)"
+      },
+      {
+        "C": "(1, 0)"
+      },
+      {
+        "D": "None"
+      }
+    ],
+    "correct choice": "A",
+    "Tags": [
+      "linear search",
+      "2d list"
+    ],
+    "Classification": "Searching Algorithms",
+    "topic": "Linear Search",
+    "level": "easy",
+    "source": "Practice Exam Fall 2026",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "'Sara' is in row index 1, column index 1, returning the tuple (1, 1)."
   },
   {
     "Question Title": "In this phase, programmer write algorithms in the form of Pseudocode or Flowchart",
@@ -152,66 +1856,6 @@
     "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Pseudocode and flowcharts are created during the Program Design phase."
-  },
-  {
-    "Question Title": "What is cache memory used for?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Long-term storage"
-      },
-      {
-        "B": "Quick access to frequently used data"
-      },
-      {
-        "C": "Network buffering"
-      },
-      {
-        "D": "Display of images"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "cache",
-      "memory"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2025",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Cache speeds up CPU access by storing frequently/recently used instructions and data."
-  },
-  {
-    "Question Title": "Which is the fastest type of memory in a computer?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "RAM"
-      },
-      {
-        "B": "ROM"
-      },
-      {
-        "C": "Registers"
-      },
-      {
-        "D": "Hard disk"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "memory hierarchy",
-      "registers"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2025",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Registers inside the CPU offer the fastest access speed of all computer memory tiers."
   },
   {
     "Question Title": "Which of the following constitutes a proper sequence in program development life cycle:",
@@ -1067,66 +2711,6 @@
     "brief explanation": "s receives (5, 3) and returns the reversed tuple (3, 5)."
   },
   {
-    "Question Title": "A main disadvantage of star topology:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "High cost"
-      },
-      {
-        "B": "Complex design"
-      },
-      {
-        "C": "Single point of failure"
-      },
-      {
-        "D": "Requires more hardware"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "networks",
-      "star topology"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Networks & Topologies",
-    "level": "easy",
-    "source": "Final Fall 2025",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "If the central hub/switch fails, the entire star network goes down."
-  },
-  {
-    "Question Title": "In star topology, all devices connected to:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Each other directly"
-      },
-      {
-        "B": "A central hub or switch"
-      },
-      {
-        "C": "A single cable"
-      },
-      {
-        "D": "Multiple routers"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "networks",
-      "star topology"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Networks & Topologies",
-    "level": "easy",
-    "source": "Final Fall 2025",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "In a star topology, every node connects to a central switch or hub."
-  },
-  {
     "Question Title": "The World Wide Web is:",
     "Code Block": "",
     "choices": [
@@ -1459,7 +3043,7 @@
     "topic": "Nested Loops",
     "level": "medium",
     "source": "Final Fall 2025",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Out of 25 pairs (i, j) with i, j in 0..4, 13 have even sum and 12 have odd sum. continue skips even sums, leaving count = 12."
   },
@@ -1792,371 +3376,6 @@
     "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "The built-in type() function returns the object's class, so type(var) == str checks for a string."
-  },
-  {
-    "Question Title": "___ is installed without users' knowledge and collect data about the user.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Cookies"
-      },
-      {
-        "B": "Adware"
-      },
-      {
-        "C": "Spyware"
-      },
-      {
-        "D": "Web Browser"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "security",
-      "spyware"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Fundamentals",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Spyware covertly monitors and collects user activity."
-  },
-  {
-    "Question Title": "Which of the following is best related to a definition of a drone?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "An aircraft."
-      },
-      {
-        "B": "Autopilot system."
-      },
-      {
-        "C": "Surgical robot."
-      },
-      {
-        "D": "Social network."
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "drones",
-      "computer fundamentals"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Fundamentals",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "A drone is an unmanned aircraft (UAV)."
-  },
-  {
-    "Question Title": "Pipelining is a process that ___.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "increases the speed of the ALU/FPU and registers."
-      },
-      {
-        "B": "starts steps of another machine cycle while still doing steps of a previous one."
-      },
-      {
-        "C": "increases the speed of the bus connecting the CPU to memory."
-      },
-      {
-        "D": "speeds up a machine cycle by removing some steps from the cycle"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "CPU",
-      "pipelining",
-      "architecture"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Pipelining overlaps Fetch, Decode, and Execute stages of consecutive instructions."
-  },
-  {
-    "Question Title": "Which of the following options accurately describes the machine cycle in a computer?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "The process of loading software into the computer's memory."
-      },
-      {
-        "B": "The time it takes for the computer to boot up and become operational."
-      },
-      {
-        "C": "The sequence of operations performed by the CPU to execute instructions."
-      },
-      {
-        "D": "The process of storing data on a computer's storage device."
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "CPU",
-      "machine cycle"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "The machine cycle is the repeating sequence the CPU uses to execute each instruction."
-  },
-  {
-    "Question Title": "Which of the following does NOT make computer faster?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Using multiple processors."
-      },
-      {
-        "B": "Buying a larger or second hard drive."
-      },
-      {
-        "C": "Cooling CPU and system unit."
-      },
-      {
-        "D": "none of the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "performance",
-      "hardware"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Adding storage capacity does not directly speed up CPU processing."
-  },
-  {
-    "Question Title": "Clock speed is measured in ___.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Bits"
-      },
-      {
-        "B": "Bytes"
-      },
-      {
-        "C": "Hz"
-      },
-      {
-        "D": "Oscillations"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "CPU",
-      "clock speed",
-      "Hz"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "CPU clock speed is measured in Hertz (Hz, MHz, GHz)."
-  },
-  {
-    "Question Title": "Which of the following components is typically found within a CPU?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Arithmetic Logic Unit (ALU)"
-      },
-      {
-        "B": "Random Access Memory (RAM)"
-      },
-      {
-        "C": "Hard Disk Drive (HDD)"
-      },
-      {
-        "D": "Network Card (NC)"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "CPU",
-      "ALU",
-      "hardware"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "The ALU is one of the core components inside the CPU."
-  },
-  {
-    "Question Title": "The machine cycle steps in correct order are ___.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "execute, store, fetch, decode."
-      },
-      {
-        "B": "store, fetch, decode, execute."
-      },
-      {
-        "C": "fetch, decode, execute, store."
-      },
-      {
-        "D": "decode, store, fetch, execute."
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "CPU",
-      "machine cycle"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Fetch -> Decode -> Execute -> Store."
-  },
-  {
-    "Question Title": "Which of the following is NOT a part of the CPU?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Arithmetic Logic Unit"
-      },
-      {
-        "B": "Main Memory"
-      },
-      {
-        "C": "Registers"
-      },
-      {
-        "D": "Control Unit"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "CPU",
-      "main memory",
-      "hardware"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Main memory (RAM) sits outside the CPU; the CPU consists of the ALU, Control Unit, and Registers."
-  },
-  {
-    "Question Title": "CPU stores the results of the calculations in ___.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "registers"
-      },
-      {
-        "B": "prefetch unit"
-      },
-      {
-        "C": "ALU/FPU"
-      },
-      {
-        "D": "control unit"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "CPU",
-      "registers"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Intermediate and final calculation results are stored in CPU registers."
-  },
-  {
-    "Question Title": "___ is a non-volatile memory.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Cache"
-      },
-      {
-        "B": "RAM"
-      },
-      {
-        "C": "ROM"
-      },
-      {
-        "D": "Registers"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "memory",
-      "ROM",
-      "non-volatile"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "ROM retains its contents even when power is turned off."
-  },
-  {
-    "Question Title": "Which of the following is the correct order of memory types based on their speed in ascending order (slowest first)?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "cache - RAM - registers"
-      },
-      {
-        "B": "RAM - registers - cache"
-      },
-      {
-        "C": "RAM - cache - registers"
-      },
-      {
-        "D": "registers - cache - RAM"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "memory hierarchy",
-      "speed"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "From slowest to fastest: RAM < Cache < Registers."
   },
   {
     "Question Title": "Programs that use interpreters are usually ___ than programs that use compilers.",
@@ -2913,67 +4132,6 @@
     "brief explanation": "Prints 5*3=15, 5*5=25, and 5*9=45 on separate lines."
   },
   {
-    "Question Title": "___ uses a central cable to which all network devices connect.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Star Network"
-      },
-      {
-        "B": "Bus Network"
-      },
-      {
-        "C": "Mesh Network"
-      },
-      {
-        "D": "All the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "networks",
-      "bus topology"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Networks & Topologies",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "In a bus topology, every node connects to a single shared backbone cable."
-  },
-  {
-    "Question Title": "Which of the following is correct about transmission types?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Parallel transmission is slower than serial transmission."
-      },
-      {
-        "B": "Parallel transmission consumes less time than serial transmission."
-      },
-      {
-        "C": "Parallel and serial transmission have similar number of paths."
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "transmission",
-      "parallel",
-      "serial"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Protocols & Transport",
-    "level": "easy",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Sending multiple bits simultaneously over parallel lines takes less time over short distances."
-  },
-  {
     "Question Title": "TE-Data, Orange, and Vodafone are examples of ___.",
     "Code Block": "",
     "choices": [
@@ -3002,37 +4160,6 @@
     "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "They are Internet Service Providers (ISPs)."
-  },
-  {
-    "Question Title": "How long does it take to transfer a file of size 80 GB over a wired network with bandwidth 10 Gbps?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "few seconds"
-      },
-      {
-        "B": "around 1 minute"
-      },
-      {
-        "C": "few minutes"
-      },
-      {
-        "D": "around 1 hour"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "networks",
-      "bandwidth",
-      "transfer time"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Protocols & Transport",
-    "level": "medium",
-    "source": "Final Fall 2024",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "80 GB = 640 Gb; 640 Gb / 10 Gbps = 64 seconds (around 1 minute)."
   },
   {
     "Question Title": "User preferences stored by Web Browsers are called ___",
@@ -3244,7 +4371,7 @@
     "topic": "Nested Loops",
     "level": "easy",
     "source": "Final Fall 2024",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "The outer loop runs once with x='red' while the inner loop iterates through all three fruits."
   },
@@ -3495,36 +4622,6 @@
     "brief explanation": "1017 % 100 = 17; 17 % 5 = 2; 2 / 2 = 1.0 (in Python 3); 1.0 + 1 = 2.0."
   },
   {
-    "Question Title": "Buses are used to transfer:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Data"
-      },
-      {
-        "B": "Addresses"
-      },
-      {
-        "C": "Control signals"
-      },
-      {
-        "D": "All of the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "buses",
-      "hardware"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Spring 2023",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "System buses include the data bus, address bus, and control bus."
-  },
-  {
     "Question Title": "What is the output of the following code?",
     "Code Block": "x = 10\ny = 50\nif x**2 > 100 and y < 100:\n    print(x, y)",
     "choices": [
@@ -3612,7 +4709,7 @@
     "topic": "Lists",
     "level": "easy",
     "source": "Final Spring 2023",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Multiplying a list by 2 repeats its elements in order: [1, 3, 2, 1, 3, 2]."
   },
@@ -3643,7 +4740,7 @@
     "topic": "Lists",
     "level": "easy",
     "source": "Final Spring 2023",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Lists allow duplicate elements, so calling append(60) twice adds 60 twice."
   },
@@ -3674,7 +4771,7 @@
     "topic": "Lists",
     "level": "easy",
     "source": "Final Spring 2023",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "[:-1] slices from the start up to, but excluding, the last element."
   },
@@ -3982,98 +5079,6 @@
     "brief explanation": "Defaults x=1, y=2 -> x becomes 3, y becomes 3 -> prints 3 3."
   },
   {
-    "Question Title": "Which of the following function calls lead to infinite recursion in the below code?",
-    "Code Block": "def fun(a):\n    if (a == 0):\n        return 0\n    return a * fun(a-1)",
-    "choices": [
-      {
-        "A": "fun(0)"
-      },
-      {
-        "B": "fun(9)"
-      },
-      {
-        "C": "fun(-3)"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "recursion",
-      "base case",
-      "infinite recursion"
-    ],
-    "Classification": "Functions",
-    "topic": "Recursion",
-    "level": "easy",
-    "source": "Final Spring 2023",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Starting at -3 and subtracting 1 moves away from the base case a == 0, causing infinite recursion."
-  },
-  {
-    "Question Title": "What is the output of the below code?",
-    "Code Block": "def func(x):\n    if(x==0 or x==1):\n        return 1\n    return func(x-1)*x\nfunc(6)",
-    "choices": [
-      {
-        "A": "120"
-      },
-      {
-        "B": "720"
-      },
-      {
-        "C": "Syntax error"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "recursion",
-      "factorial"
-    ],
-    "Classification": "Functions",
-    "topic": "Recursion",
-    "level": "easy",
-    "source": "Final Spring 2023",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "func computes factorial recursively: func(6) = 6! = 720. (Duplicate of Q26 in the same exam paper.)"
-  },
-  {
-    "Question Title": "Which of these is false about recursion?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Recursive function can be replaced by a non-recursive function"
-      },
-      {
-        "B": "Recursive functions usually take more memory space than non-recursive function"
-      },
-      {
-        "C": "Recursive functions run faster than non-recursive function"
-      },
-      {
-        "D": "Recursion makes programs easier to understand"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "recursion",
-      "performance",
-      "call stack"
-    ],
-    "Classification": "Functions",
-    "topic": "Recursion",
-    "level": "easy",
-    "source": "Final Spring 2023",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Recursion generally incurs function-call and stack overhead, making it slower than equivalent iteration."
-  },
-  {
     "Question Title": "What is the output of the add() function call?",
     "Code Block": "def add(a, b):\n    return a+5, b+5\nresult = add(3, 2)\nprint(result)",
     "choices": [
@@ -4222,7 +5227,7 @@
     "topic": "Nested Loops",
     "level": "easy",
     "source": "Final Spring 2023",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "i takes 10 values (0..9) and j takes 9 values (-1..-9), so x = 10 * 9 = 90."
   },
@@ -5887,7 +6892,7 @@
     "topic": "File Modes & Writing",
     "level": "medium",
     "source": "Sheet 6",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "readline() consumes 'cat\\n', so readlines() returns the remaining lines with newlines preserved."
   },
@@ -6468,7 +7473,7 @@
     "topic": "Break & Continue",
     "level": "easy",
     "source": "Sheet 4",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "Prints P and Y, skips T (continue), prints H, and stops at O (break), outputting PYH."
   },
@@ -6740,7 +7745,7 @@
     "topic": "While Loops",
     "level": "easy",
     "source": "Sheet 4",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "Starting at 1 and adding 2 produces only odd numbers (1, 3, 5, 7, ...), so i != 6 is always True."
   },
@@ -6770,7 +7775,7 @@
     "topic": "While Loops",
     "level": "easy",
     "source": "Sheet 4",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "Use an indefinite while loop whenever the number of iterations isn't known beforehand."
   },
@@ -8311,7 +9316,7 @@
     "topic": "For Loops",
     "level": "easy",
     "source": "Midterm Fall 2026",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Three temperatures exceed 30 (31, 35, 33) so count is 3, and hot tracks the maximum value which is 35."
   },
@@ -8840,7 +9845,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Mid term Fall 24",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Logical errors do not trigger compiler/interpreter error messages or crashes, making them the hardest to detect."
   },
@@ -8865,7 +9870,7 @@
     "topic": "Boolean Logic",
     "level": "easy",
     "source": "Mid term Fall 24",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Because separate 'if' statements are used instead of 'elif', x = 6 triggers all three 'if' blocks and x = 4 also triggers the final 'else'."
   },
@@ -9449,7 +10454,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Mid Term Fall23",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Python is a high-level programming language; Assembly is low-level, and compilers/interpreters are translators."
   },
@@ -9480,7 +10485,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Mid Term Fall23",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "An assembler translates low-level assembly mnemonics into binary machine code."
   },
@@ -9603,7 +10608,7 @@
     "topic": "Strings",
     "level": "easy",
     "source": "Mid Term Fall23",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "In Python, strings are ordered, indexed, immutable sequences (collections) of characters."
   },
@@ -9697,7 +10702,7 @@
     "topic": "Types, Input & Formatting",
     "level": "easy",
     "source": "Mid Term Fall23",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Python provides built-in functions float(), int(), and str() for type conversion."
   },
@@ -9759,7 +10764,7 @@
     "topic": "Flowcharts",
     "level": "easy",
     "source": "Midterm Practice Exam",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Creating flowcharts and pseudocode takes place during the Program Design phase of the Program Development Life Cycle."
   },
@@ -11033,7 +12038,7 @@
     "topic": "Flowcharts",
     "level": "medium",
     "source": "Picks",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "A pre-test while loop checks its condition in a diamond before entering the body; the body's last step loops back to that diamond."
   },
@@ -11103,38 +12108,6 @@
   },
   {
     "Question Title": "What is the output?",
-    "Code Block": "d = {1: 'one', True: 'yes', 1.0: 'float'}\nprint(len(d), d[1])",
-    "choices": [
-      {
-        "A": "3 one"
-      },
-      {
-        "B": "2 yes"
-      },
-      {
-        "C": "1 float"
-      },
-      {
-        "D": "TypeError"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "dictionaries",
-      "key equality",
-      "hashing",
-      "edge case"
-    ],
-    "Classification": "Data Structures",
-    "topic": "Dictionaries",
-    "level": "hard",
-    "source": "Picks",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "In Python, 1 == True == 1.0 and they share the same hash, so all three map to a single dictionary key whose value is overwritten by 'float'."
-  },
-  {
-    "Question Title": "What is the output?",
     "Code Block": "grid = [[1, 2], [3, 4]]\ncopy_grid = grid[:]\ncopy_grid[0].append(9)\nprint(grid[0], len(copy_grid[1]))",
     "choices": [
       {
@@ -11167,38 +12140,6 @@
   },
   {
     "Question Title": "What is the output?",
-    "Code Block": "nums = [1, 2, 3, 4]\nfor n in nums:\n    if n % 2 == 0:\n        nums.remove(n)\nprint(nums)",
-    "choices": [
-      {
-        "A": "[1, 3]"
-      },
-      {
-        "B": "[1, 2, 3, 4]"
-      },
-      {
-        "C": "[1, 3]"
-      },
-      {
-        "D": "RuntimeError"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "lists",
-      "for loop",
-      "remove()",
-      "mutation during iteration"
-    ],
-    "Classification": "Data Structures",
-    "topic": "Lists",
-    "level": "hard",
-    "source": "Picks",
-    "topic_excluded": true,
-    "exam_excluded": true,
-    "brief explanation": "Removing 2 shifts 3 into index 1 and 4 into index 2; the iterator advances to index 2 (value 4) and removes 4, skipping 3 and leaving [1, 3]."
-  },
-  {
-    "Question Title": "What is the output?",
     "Code Block": "s = 'ab,cd,ef'\nparts = s.split(',')\nprint('-'.join(parts[::-1]))",
     "choices": [
       {
@@ -11225,7 +12166,7 @@
     "topic": "Strings",
     "level": "medium",
     "source": "Picks",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "split(',') creates ['ab', 'cd', 'ef'], [::-1] reverses the list order to ['ef', 'cd', 'ab'], and '-'.join(...) produces 'ef-cd-ab'."
   },
@@ -11256,7 +12197,7 @@
     "topic": "Strings",
     "level": "medium",
     "source": "Picks",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "Strings are immutable so s stays 'hello', and the optional count=1 argument in replace() replaces only the first occurrence of 'l'."
   },
@@ -11351,7 +12292,7 @@
     "topic": "File Modes & Writing",
     "level": "easy",
     "source": "Picks",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "open() returns a file handle object (e.g. _io.TextIOWrapper), not the file's contents directly."
   },
@@ -11381,7 +12322,7 @@
     "topic": "File Modes & Writing",
     "level": "easy",
     "source": "Picks",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "Opening an existing file in 'w' mode truncates it to empty before writing new content."
   },
@@ -11781,7 +12722,7 @@
     "topic": "Reading Files",
     "level": "easy",
     "source": "Picks",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "readline() reads a single line string; readlines() returns a list containing all remaining lines."
   },
@@ -11902,7 +12843,7 @@
     "topic": "Try / Except Handling",
     "level": "easy",
     "source": "Picks",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "d['b'] raises KeyError; Python skips ValueError and runs the matching except KeyError block."
   },
@@ -12392,38 +13333,6 @@
   },
   {
     "Question Title": "What is the output?",
-    "Code Block": "def append_tag(tag, tags=[]):\n    tags.append(tag)\n    return tags\n\na = append_tag('py')\nb = append_tag('js')\nprint(a, b, a is b)",
-    "choices": [
-      {
-        "A": "['py'] ['js'] False"
-      },
-      {
-        "B": "['py'] ['py', 'js'] False"
-      },
-      {
-        "C": "['py', 'js'] ['py', 'js'] True"
-      },
-      {
-        "D": "['py', 'js'] ['py', 'js'] False"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "functions",
-      "mutable default argument",
-      "aliasing",
-      "identity"
-    ],
-    "Classification": "Functions",
-    "topic": "Parameters & Arguments",
-    "level": "hard",
-    "source": "Picks",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "Mutable default arguments are created once at function definition time, so both calls share and mutate the exact same list object."
-  },
-  {
-    "Question Title": "What is the output?",
     "Code Block": "def reset(items):\n    items = [0, 0]\n    return items\n\nnums = [1, 2, 3]\nout = reset(nums)\nprint(nums, out)",
     "choices": [
       {
@@ -12485,165 +13394,6 @@
     "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "inner() resolves x from the enclosing outer() scope (20), returning 25, while the global x remains unchanged at 10."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "count = 0\nfor i in range(1, 5):\n    if i == 3:\n        break\n    count += 1\nelse:\n    count += 10\nprint(count)",
-    "choices": [
-      {
-        "A": "2"
-      },
-      {
-        "B": "12"
-      },
-      {
-        "C": "14"
-      },
-      {
-        "D": "3"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "loops",
-      "for-else",
-      "break"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Break & Continue",
-    "level": "medium",
-    "source": "Picks",
-    "topic_excluded": true,
-    "exam_excluded": true,
-    "brief explanation": "Because the loop terminates early via break when i == 3, the loop's else clause is skipped, leaving count equal to 2."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "def check(items):\n    for x in items:\n        if x < 0:\n            return 'Negative'\n    else:\n        return 'Non-negative'\n\nprint(check([2, 4, 6]), check([]))",
-    "choices": [
-      {
-        "A": "Non-negative None"
-      },
-      {
-        "B": "Non-negative Non-negative"
-      },
-      {
-        "C": "Negative Non-negative"
-      },
-      {
-        "D": "Error"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "loops",
-      "for-else",
-      "functions",
-      "empty list"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "For Loops",
-    "level": "hard",
-    "source": "Picks",
-    "topic_excluded": true,
-    "exam_excluded": true,
-    "brief explanation": "The else clause on a for loop executes whenever the loop finishes without hitting break/return — including when iterating over an empty list."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "a = [1, 2]\nb = [1, 2]\nc = a\nprint(a == b, a is b, a is c)",
-    "choices": [
-      {
-        "A": "True True True"
-      },
-      {
-        "B": "True False True"
-      },
-      {
-        "C": "False False True"
-      },
-      {
-        "D": "True False False"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "lists",
-      "equality",
-      "identity",
-      "is vs =="
-    ],
-    "Classification": "Python Basics",
-    "topic": "Types, Input & Formatting",
-    "level": "medium",
-    "source": "Picks",
-    "topic_excluded": true,
-    "exam_excluded": true,
-    "brief explanation": "== compares values (True for both [1, 2]), whereas 'is' compares object identity: a and b are distinct objects (False), while c aliases a (True)."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "print(0 or 'hi' and 5, 1 and 0 or 'ok')",
-    "choices": [
-      {
-        "A": "True True"
-      },
-      {
-        "B": "5 ok"
-      },
-      {
-        "C": "hi 0"
-      },
-      {
-        "D": "0 ok"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "operators",
-      "short-circuit evaluation",
-      "and/or",
-      "truthiness"
-    ],
-    "Classification": "Python Basics",
-    "topic": "Types, Input & Formatting",
-    "level": "hard",
-    "source": "Picks",
-    "topic_excluded": true,
-    "exam_excluded": true,
-    "brief explanation": "Python's 'and'/'or' return the deciding operand rather than a bool: 'hi' and 5 evaluates to 5, so 0 or 5 is 5; 1 and 0 is 0, so 0 or 'ok' is 'ok'."
-  },
-  {
-    "Question Title": "What is the output?",
-    "Code Block": "x = 5\ny = x\nx += 3\na = [5]\nb = a\na += [3]\nprint(y, b)",
-    "choices": [
-      {
-        "A": "8 [5, 3]"
-      },
-      {
-        "B": "5 [5]"
-      },
-      {
-        "C": "5 [5, 3]"
-      },
-      {
-        "D": "8 [5]"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "variables",
-      "augmented assignment",
-      "mutability",
-      "immutability"
-    ],
-    "Classification": "Python Basics",
-    "topic": "Types, Input & Formatting",
-    "level": "hard",
-    "source": "Picks",
-    "topic_excluded": true,
-    "exam_excluded": true,
-    "brief explanation": "On immutable ints, x += 3 rebinds x to 8 while y stays 5. On mutable lists, a += [3] mutates the shared list in place, so b also sees [5, 3]."
   },
   {
     "Question Title": "The following expression will evaluate to __.",
@@ -12952,36 +13702,6 @@
     "brief explanation": "A is indexed as A[i][k] where i ranges over X and k ranges over Z, so A has dimensions X by Z."
   },
   {
-    "Question Title": "Who is responsible for managing the databases within an organization?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Database Administrator"
-      },
-      {
-        "B": "Database Designer"
-      },
-      {
-        "C": "Database Programmer"
-      },
-      {
-        "D": "Database User"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "databases",
-      "DBA"
-    ],
-    "Classification": "Databases & SQL",
-    "topic": "Relational Concepts",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "A Database Administrator (DBA) manages security, backups, access, and performance of databases."
-  },
-  {
     "Question Title": "What software is used to create, maintain, and access databases?",
     "Code Block": "",
     "choices": [
@@ -13010,66 +13730,6 @@
     "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "A Database Management System (DBMS) provides creation, maintenance, and querying capabilities."
-  },
-  {
-    "Question Title": "What protects against data destruction and misuse in addition to unauthorized access of a database?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Data Collection"
-      },
-      {
-        "B": "Data Security"
-      },
-      {
-        "C": "Data Privacy"
-      },
-      {
-        "D": "Data Integrity"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "databases",
-      "security"
-    ],
-    "Classification": "Databases & SQL",
-    "topic": "Relational Concepts",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Data security safeguards databases from unauthorized access, misuse, and destruction."
-  },
-  {
-    "Question Title": "The process of ensuring that data entered into the database is valid is called __.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Data Dictionary"
-      },
-      {
-        "B": "Data Integrity"
-      },
-      {
-        "C": "Data Validation"
-      },
-      {
-        "D": "Data Locking"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "databases",
-      "validation"
-    ],
-    "Classification": "Databases & SQL",
-    "topic": "Relational Concepts",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Data validation checks entered values against rules and constraints."
   },
   {
     "Question Title": "Who write the programs needed to access the database or tie the database to other programs?",
@@ -13411,36 +14071,6 @@
     "brief explanation": "Both calls leave b at its default value of 1."
   },
   {
-    "Question Title": "What will be the output of the following code snippet?",
-    "Code Block": "def myfunc(x):\n    if (x > 4):\n        x = x - 1\n        myfunc(x)\n        print(x)\nmyfunc(5)",
-    "choices": [
-      {
-        "A": "45"
-      },
-      {
-        "B": "44"
-      },
-      {
-        "C": "12345"
-      },
-      {
-        "D": "012345"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "recursion",
-      "functions"
-    ],
-    "Classification": "Functions",
-    "topic": "Recursion",
-    "level": "medium",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Wait: myfunc(5) sets x=4, calls myfunc(4) (does nothing), then prints 4 once! (OCR/paper answer key nuance: prints 4)."
-  },
-  {
     "Question Title": "For the func(a, b) to execute without errors ___.",
     "Code Block": "def func(a, b):\n    for i in range(len(a)):\n        if(a[i]-b[i]!=0):\n            print a[i]-b[i]\n            return 0\n    return 1",
     "choices": [
@@ -13625,126 +14255,6 @@
     "brief explanation": "Each A[j] is added A[j] times: 1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55."
   },
   {
-    "Question Title": "In the matrix multiplication code, how many times is the addition operation executed?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "X + Y + Z"
-      },
-      {
-        "B": "X * Y - Z"
-      },
-      {
-        "C": "X * Y * Z"
-      },
-      {
-        "D": "X - Y * Z"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "matrix multiplication",
-      "complexity"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Nested Loops",
-    "level": "medium",
-    "source": "Final Fall 2022",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "The innermost statement runs X * Y * Z times."
-  },
-  {
-    "Question Title": "What is the name of the sorting algorithm?",
-    "Code Block": "for i in range(len(A)):\n    key = A[i]\n    j = i - 1\n    while (COND):\n        A[j+1] = A[j]\n        j -= 1\n    A[j+1] = key",
-    "choices": [
-      {
-        "A": "Bubble sort"
-      },
-      {
-        "B": "Selection sort"
-      },
-      {
-        "C": "Binary sort"
-      },
-      {
-        "D": "Insertion sort"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "insertion sort",
-      "sorting"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Shifting larger elements right to insert key at its sorted position is Insertion sort."
-  },
-  {
-    "Question Title": "What is the input to a merge sort function?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "two unsorted arrays"
-      },
-      {
-        "B": "two sorted arrays"
-      },
-      {
-        "C": "one unsorted array"
-      },
-      {
-        "D": "one sorted array and one unsorted array"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "merge sort",
-      "algorithms"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Merge sort takes a single unsorted array and recursively splits and merges it."
-  },
-  {
-    "Question Title": "If A = [25, 27, 10, 7, 45, 15], what is A after executing all iterations of insertion sort?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "A = [7, 10, 15, 25, 27, 45]"
-      },
-      {
-        "B": "A = [25, 27, 10, 7, 45, 15]"
-      },
-      {
-        "C": "A = [10, 25, 27, 7, 45, 15]"
-      },
-      {
-        "D": "A = [45, 27, 25, 15, 10, 7]"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "insertion sort",
-      "sorting"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Insertion sort produces the ascending sorted list [7, 10, 15, 25, 27, 45]."
-  },
-  {
     "Question Title": "Applying bubble sort to the array [11, 33, 10, 43, 8, 23] to sort in descending order, the array after first pass __.",
     "Code Block": "",
     "choices": [
@@ -13771,7 +14281,7 @@
     "topic": "Sorting Algorithms",
     "level": "medium",
     "source": "Final Fall 2022",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Swapping adjacent pairs when left < right moves the smallest element (8) to the end: [33, 11, 43, 10, 23, 8]."
   },
@@ -13802,40 +14312,9 @@
     "topic": "Sorting Algorithms",
     "level": "medium",
     "source": "Final Fall 2022",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Second pass on [33, 11, 43, 10, 23, 8] bubbles 10 into index 4: [33, 43, 11, 23, 10, 8]."
-  },
-  {
-    "Question Title": "What is the expression for COND for the insertion sort code to work correctly?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "j>0 and key<A[j]"
-      },
-      {
-        "B": "j>=0 and key<A[j]"
-      },
-      {
-        "C": "j>=i or key<A[i]"
-      },
-      {
-        "D": "j<=0 or key<A[j]"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "insertion sort",
-      "while loop",
-      "boundary"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "medium",
-    "source": "Final Fall 2022",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "j must include index 0 (j >= 0) so the element can move to the front when key < A[j]."
   },
   {
     "Question Title": "Applying bubble sort to the array [11, 33, 10, 43, 8, 23] to sort in descending order, there will be no exchange at ___ pass.",
@@ -13864,69 +14343,9 @@
     "topic": "Sorting Algorithms",
     "level": "medium",
     "source": "Final Fall 2022",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Pass 1: [33,11,43,10,23,8]; Pass 2: [33,43,11,23,10,8]; Pass 3: [43,33,23,11,10,8] (now sorted). Pass 4 performs no exchanges."
-  },
-  {
-    "Question Title": "If A = [25, 27, 10, 7, 45, 15], what is A after executing the third iteration (i=2) of insertion sort?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "A = [25, 27, 10, 7, 45, 15]"
-      },
-      {
-        "B": "A = [7, 10, 15, 25, 27, 45]"
-      },
-      {
-        "C": "A = [10, 25, 27, 7, 45, 15]"
-      },
-      {
-        "D": "A = [45, 27, 25, 15, 10, 7]"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "insertion sort",
-      "tracing"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "medium",
-    "source": "Final Fall 2022",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "On i=2, key=10 shifts 27 and 25 right to yield [10, 25, 27, 7, 45, 15]."
-  },
-  {
-    "Question Title": "If A = [25, 27, 10, 7, 45, 15], what is A after executing the first iteration of the insertion sort outer loop?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "A = [10, 25, 27, 7, 45, 15]"
-      },
-      {
-        "B": "A = [25, 27, 10, 7, 45, 15]"
-      },
-      {
-        "C": "A = [7, 10, 15, 25, 27, 45]"
-      },
-      {
-        "D": "A = [45, 27, 25, 15, 10, 7]"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "insertion sort",
-      "tracing"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "medium",
-    "source": "Final Fall 2022",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "On i=0, j=-1 so A remains [25, 27, 10, 7, 45, 15]."
   },
   {
     "Question Title": "How many times the following print will be executed?",
@@ -13990,67 +14409,6 @@
     "brief explanation": "30 ≡ 10 ≡ 2 (mod 4), whereas 8, 20, and 40 are all ≡ 0 (mod 4)."
   },
   {
-    "Question Title": "In order to work correctly, the recursive search function assumes that __.",
-    "Code Block": "def do(arr, low, high, x):\n    if high >= low:\n        mid = (high + low)/2\n        if arr[mid] == x: return mid\n        elif arr[mid] < x: return do(arr, mid+1, high, x)\n        else: return do(arr, low, mid-1, x)\n    else:\n        return -1",
-    "choices": [
-      {
-        "A": "arr is an array that must be in an ascending order"
-      },
-      {
-        "B": "arr is an array that must be in a descending order"
-      },
-      {
-        "C": "arr must be array of integers"
-      },
-      {
-        "D": "x must exist in the elements of arr"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "binary search",
-      "recursion",
-      "precondition"
-    ],
-    "Classification": "Searching Algorithms",
-    "topic": "Binary Search",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Since arr[mid] < x searches the right half, arr must be sorted in ascending order."
-  },
-  {
-    "Question Title": "The recursive function do(arr, low, high, x) is using recursion to do __.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Linear search"
-      },
-      {
-        "B": "Bubble Sort"
-      },
-      {
-        "C": "Binary search"
-      },
-      {
-        "D": "Merge Sort"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "binary search",
-      "recursion"
-    ],
-    "Classification": "Searching Algorithms",
-    "topic": "Binary Search",
-    "level": "easy",
-    "source": "Final Fall 2022",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Halving the search interval recursively at mid implements binary search."
-  },
-  {
     "Question Title": "If arr length is 10^6 elements. At worst case, how many times the variable mid will be calculated in binary search?",
     "Code Block": "",
     "choices": [
@@ -14080,158 +14438,6 @@
     "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "log_2(10^6) ≈ 20 iterations."
-  },
-  {
-    "Question Title": "Comparing Complex Instruction Set Computers (CISC) and Reduced Instruction Set Computers (RISC) ...",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "RISC is complicated"
-      },
-      {
-        "B": "CISC is simple"
-      },
-      {
-        "C": "RISC instruction is faster than CISC"
-      },
-      {
-        "D": "CISC instruction is faster than RISC"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "CPU",
-      "RISC",
-      "CISC"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2021",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "RISC uses simple, uniform instructions that typically execute faster per instruction than complex CISC instructions."
-  },
-  {
-    "Question Title": "What is the function of the Arithmetic Logic Unit (ALU)?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Executes arithmetic and logical operations."
-      },
-      {
-        "B": "Converts decimal integers to binary."
-      },
-      {
-        "C": "Connects the logical gates."
-      },
-      {
-        "D": "Monitors the arithmetic"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "CPU",
-      "ALU"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2021",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "The ALU performs all arithmetic and logical operations inside the CPU."
-  },
-  {
-    "Question Title": "Which of the following doesn't affect the processor efficiency?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Clock speed"
-      },
-      {
-        "B": "Number of cores"
-      },
-      {
-        "C": "Data bus width"
-      },
-      {
-        "D": "Hard disk capacity"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "CPU",
-      "performance"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2021",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Hard disk capacity affects storage size, not CPU execution efficiency."
-  },
-  {
-    "Question Title": "Which of the following is an operating system enhancement?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Multi-tasking"
-      },
-      {
-        "B": "Multi-threading"
-      },
-      {
-        "C": "Multi-processing"
-      },
-      {
-        "D": "All of the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "operating system",
-      "multitasking",
-      "multithreading"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Operating Systems & Software",
-    "level": "easy",
-    "source": "Final Fall 2021",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "All three are OS features that improve responsiveness and throughput."
-  },
-  {
-    "Question Title": "The machine cycle for a machine language instruction consists of ...",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Execute - Fetch - Decode"
-      },
-      {
-        "B": "Fetch - Decode - Execute"
-      },
-      {
-        "C": "Get - Encode - Decode"
-      },
-      {
-        "D": "Encode - Decode - Multiplex"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "CPU",
-      "machine cycle"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "PDLC & Programming Languages",
-    "level": "easy",
-    "source": "Final Fall 2021",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "The CPU machine cycle executes in order: Fetch, Decode, Execute."
   },
   {
     "Question Title": "Given a positive integer x, does the following code always print the correct message?",
@@ -14462,7 +14668,7 @@
     "topic": "Strings",
     "level": "easy",
     "source": "Final Fall 2021",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "'xy' + str(1) is 'xy1', and 2 * 'xy1' is 'xy1xy1' (None of the above)."
   },
@@ -14497,36 +14703,6 @@
     "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "len(s) is 5 and s[3:] is 'LO', so 5 * 'LO' = 'LOLOLOLOLO'."
-  },
-  {
-    "Question Title": "What is meant by computer network reliability?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "When one node fails, other nodes continue to serve."
-      },
-      {
-        "B": "Adding more nodes to the network when needed."
-      },
-      {
-        "C": "A message will never be lost."
-      },
-      {
-        "D": "Very hard to attack."
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "networks",
-      "reliability"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Networks & Topologies",
-    "level": "easy",
-    "source": "Final Fall 2021",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Reliability refers to fault tolerance—continuing service even when a node or link fails."
   },
   {
     "Question Title": "What is the network core components?",
@@ -14942,96 +15118,6 @@
     "brief explanation": "(0+5)//2=2, (3+5)//2=4, (5+5)//2=5."
   },
   {
-    "Question Title": "Which of the following printers has its speed measured in page/minute",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Dot-matrix printers"
-      },
-      {
-        "B": "Laser printers"
-      },
-      {
-        "C": "Line printers"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "printers",
-      "output devices"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Laser printers measure speed in pages per minute (PPM)."
-  },
-  {
-    "Question Title": "Motherboard buses do not include:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Data Bus"
-      },
-      {
-        "B": "Control Bus"
-      },
-      {
-        "C": "Address Bus"
-      },
-      {
-        "D": "Language Bus"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "buses",
-      "motherboard"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "The three system buses are data, address, and control; there is no language bus."
-  },
-  {
-    "Question Title": "Which of the following is NOT an efficiency factor of processors?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Operating System"
-      },
-      {
-        "B": "Data bus width"
-      },
-      {
-        "C": "Number of cores"
-      },
-      {
-        "D": "Cache memory type & size"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "CPU",
-      "performance"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Bus width, core count, and cache are hardware CPU efficiency factors; OS is software."
-  },
-  {
     "Question Title": "Computer components do not include:",
     "Code Block": "",
     "choices": [
@@ -15058,240 +15144,9 @@
     "topic": "Computer Hardware & CPU",
     "level": "easy",
     "source": "Final Fall 2020",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "A router is a networking device, not an internal component of a computer."
-  },
-  {
-    "Question Title": "Instruction Time is",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "The time taken by CU to fetch an instruction, minus the time to decode the instruction"
-      },
-      {
-        "B": "The time taken by the ALU to execute the instruction"
-      },
-      {
-        "C": "The time taken by the CU to fetch an instruction, plus the time to decode the instruction"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "CPU",
-      "machine cycle",
-      "instruction time"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Hardware & CPU",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Instruction time (I-time) = fetch time + decode time."
-  },
-  {
-    "Question Title": "The Unicode character encoding can represent more characters than the ASCII character encoding.",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "True"
-      },
-      {
-        "B": "False"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "unicode",
-      "ASCII",
-      "encoding"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Data Representation",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Standard ASCII uses 7 bits (128 characters), whereas Unicode covers over a million code points."
-  },
-  {
-    "Question Title": "With regard to speed of access:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Cache is faster than Registers"
-      },
-      {
-        "B": "Hard disks are faster than RAM"
-      },
-      {
-        "C": "Magnetic tapes are faster than PROM"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "memory hierarchy",
-      "speed"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Registers are faster than cache, RAM is faster than hard disks, and PROM is faster than magnetic tapes."
-  },
-  {
-    "Question Title": "The advantage of magnetic tapes is that they are",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Non-volatile and fast"
-      },
-      {
-        "B": "Cheap and fast"
-      },
-      {
-        "C": "Cheap and volatile"
-      },
-      {
-        "D": "Non-volatile and cheap"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "magnetic tapes",
-      "secondary storage"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Magnetic tapes are slow (sequential) but non-volatile and very cheap per gigabyte for backups."
-  },
-  {
-    "Question Title": "Which is not an example of secondary storage units",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Hard Disk"
-      },
-      {
-        "B": "EPROM"
-      },
-      {
-        "C": "DVD"
-      },
-      {
-        "D": "Flash Memory"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "secondary storage",
-      "EPROM"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "EPROM is a type of non-volatile ROM chip, not a secondary storage unit."
-  },
-  {
-    "Question Title": "Inside the CPU, the special units of very fast memory are called ...",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Registers"
-      },
-      {
-        "B": "Control Units"
-      },
-      {
-        "C": "Logic Units"
-      },
-      {
-        "D": "Arithmetic Units"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "CPU",
-      "registers"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Registers are the ultra-fast internal storage units inside the CPU."
-  },
-  {
-    "Question Title": "Which of the following is correct about cache memory?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Processor looks first in cache"
-      },
-      {
-        "B": "Comes in 1, 2, or 3 levels"
-      },
-      {
-        "C": "Faster than main memory"
-      },
-      {
-        "D": "All the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "cache",
-      "memory hierarchy"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "All three statements accurately describe CPU cache memory."
-  },
-  {
-    "Question Title": "Multi-processing means having more than one user using the same machine",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "True"
-      },
-      {
-        "B": "False"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "operating system",
-      "multiprocessing",
-      "multi-user"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Operating Systems & Software",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Multiple users sharing a machine is multi-user; multiprocessing means multiple CPUs/cores executing tasks."
   },
   {
     "Question Title": "Which is not an application software?",
@@ -15354,67 +15209,6 @@
     "brief explanation": "Each option includes at least one application software package (Teams, Word, AutoCAD, Photoshop)."
   },
   {
-    "Question Title": "A good Operating System is usually:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Multi-tasking"
-      },
-      {
-        "B": "Multi-threaded"
-      },
-      {
-        "C": "Multi-user"
-      },
-      {
-        "D": "All the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "operating system",
-      "features"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Operating Systems & Software",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Modern OSes support multitasking, multithreading, and multiple users."
-  },
-  {
-    "Question Title": "'Bootstrap' is used to:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "fight computer viruses"
-      },
-      {
-        "B": "control the printer"
-      },
-      {
-        "C": "load Operating System"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "bootstrap",
-      "BIOS",
-      "operating system"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Operating Systems & Software",
-    "level": "easy",
-    "source": "Final Fall 2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Bootstrapping loads the operating system kernel into RAM at startup."
-  },
-  {
     "Question Title": "Which is not an operating system?",
     "Code Block": "",
     "choices": [
@@ -15440,7 +15234,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Final Fall 2020",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "A C compiler is a language translator, not an operating system."
   },
@@ -15592,7 +15386,7 @@
     "topic": "If / Elif / Else",
     "level": "easy",
     "source": "Final Fall 2019/2020",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "140 > 100 prints 'Fast', then 140 <= 0 is False so the else prints 'Slow' as well."
   },
@@ -16356,37 +16150,6 @@
     "brief explanation": "End systems such as clients and servers sit at the network edge; routers and switches form the core."
   },
   {
-    "Question Title": "The fiber optic cables used in networks are an example of",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Wireless connections"
-      },
-      {
-        "B": "Low speed connections"
-      },
-      {
-        "C": "Wired connections"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "networks",
-      "fiber optic",
-      "wired"
-    ],
-    "Classification": "How Apps & Web Work",
-    "topic": "Protocols & Transport",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "Fiber optic cables are high-speed guided (wired) transmission media."
-  },
-  {
     "Question Title": "In computer networks, routers are used at the core to ...",
     "Code Block": "",
     "choices": [
@@ -16664,37 +16427,6 @@
     "brief explanation": "Both i and j start at 0, so Prod immediately becomes 0."
   },
   {
-    "Question Title": "When Program B (insertion sort) is executed, the printed output will be",
-    "Code Block": "arr = [8,6,5,7,4,3]\nfor i in range(1, len(arr)):\n    k = arr[i]\n    j = i - 1\n    while j >= 0 and k < arr[j]:\n        arr[j+1] = arr[j]\n        j = j - 1\n    arr[j+1] = k\nprint arr",
-    "choices": [
-      {
-        "A": "[6, 5, 7, 4, 3, 8]"
-      },
-      {
-        "B": "[3, 8, 6, 5, 7, 4]"
-      },
-      {
-        "C": "[8, 7, 6, 5, 4, 3]"
-      },
-      {
-        "D": "[3, 4, 5, 6, 7, 8]"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "insertion sort",
-      "sorting",
-      "algorithms"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "easy",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Insertion sort rearranges arr into ascending order: [3, 4, 5, 6, 7, 8]."
-  },
-  {
     "Question Title": "When Program C (bubble sort) is executed, the printed output will be",
     "Code Block": "a = [8,6,5,7,4,3]\nfor i in range(len(a)-1, 0, -1):\n    for j in range(i):\n        if a[j] > a[j+1]:\n            temp = a[j]; a[j] = a[j+1]; a[j+1] = temp\nprint a",
     "choices": [
@@ -16786,37 +16518,6 @@
     "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "Linear search is O(n), whereas sorting first with bubble sort is O(n^2)."
-  },
-  {
-    "Question Title": "In Program B (insertion sort on arr = [8,6,5,7,4,3]), the smallest and largest values assigned to j are",
-    "Code Block": "arr = [8,6,5,7,4,3]\nfor i in range(1, len(arr)):\n    k = arr[i]; j = i - 1\n    while j >= 0 and k < arr[j]:\n        arr[j+1] = arr[j]; j = j - 1\n    arr[j+1] = k",
-    "choices": [
-      {
-        "A": "0, 4"
-      },
-      {
-        "B": "-1, 4"
-      },
-      {
-        "C": "3, 8"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "insertion sort",
-      "tracing",
-      "while loop"
-    ],
-    "Classification": "Loops & Iteration",
-    "topic": "Sorting Algorithms",
-    "level": "medium",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "j starts up to len(arr)-2 = 4 and decrements to -1 when inserting a new minimum at index 0."
   },
   {
     "Question Title": "In Program C (bubble sort on a=[8,6,5,7,4,3]), the smallest and largest values assigned to temp are",
@@ -17149,36 +16850,6 @@
     "brief explanation": "L starts at 5; iterations only update F until A[5] == 11 sets L = -1."
   },
   {
-    "Question Title": "In Program E with interpolation formula M = (I-A[F])*(L-F)/(A[L]-A[F])+F and I = 11, what values does M take?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "2, 4, 5"
-      },
-      {
-        "B": "2, 5"
-      },
-      {
-        "C": "5"
-      },
-      {
-        "D": "There will be a syntax error"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "interpolation search",
-      "algorithms"
-    ],
-    "Classification": "Searching Algorithms",
-    "topic": "Binary Search",
-    "level": "medium",
-    "source": "Final Fall 2019/2020",
-    "topic_excluded": false,
-    "exam_excluded": false,
-    "brief explanation": "On the first step: (11-1)*(5-0)/(11-1)+0 = 5, finding 11 immediately."
-  },
-  {
     "Question Title": "If the 5th line of Program 1 (binary search) is modified to M = F + (L - F) / 3:",
     "Code Block": "",
     "choices": [
@@ -17296,147 +16967,9 @@
     "topic": "Flowcharts",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Flowcharts are created during the Program Design phase."
-  },
-  {
-    "Question Title": "Secondary storage devices are usually",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Slower than RAM"
-      },
-      {
-        "B": "Larger than RAM"
-      },
-      {
-        "C": "Non-volatile"
-      },
-      {
-        "D": "All of the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "secondary storage",
-      "memory"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Secondary storage is non-volatile, larger in capacity, and slower than RAM."
-  },
-  {
-    "Question Title": "Which of the following is part of the CPU:",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Flash memory"
-      },
-      {
-        "B": "Registers"
-      },
-      {
-        "C": "RAM"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "CPU",
-      "registers"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Registers are high-speed storage built inside the CPU."
-  },
-  {
-    "Question Title": "Which memory is faster",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Cache level 1"
-      },
-      {
-        "B": "Registers"
-      },
-      {
-        "C": "Cache level 2"
-      },
-      {
-        "D": "RAM"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "memory hierarchy",
-      "speed"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Registers are the fastest memory in the hierarchy."
-  },
-  {
-    "Question Title": "Magnetic tapes are random-access devices",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "True"
-      },
-      {
-        "B": "False"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "magnetic tapes",
-      "sequential access"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Magnetic tapes are sequential-access storage devices."
-  },
-  {
-    "Question Title": "Flash memory is non-volatile",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "True"
-      },
-      {
-        "B": "False"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "flash memory",
-      "non-volatile"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Flash memory retains data without power."
   },
   {
     "Question Title": "Windows is an example of",
@@ -17464,39 +16997,9 @@
     "topic": "Operating Systems & Software",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Windows is an operating system, which is a category of system software."
-  },
-  {
-    "Question Title": "File Management is one of the tasks of",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "ALU"
-      },
-      {
-        "B": "Control Unit"
-      },
-      {
-        "C": "Operating System"
-      },
-      {
-        "D": "Compiler"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "operating system",
-      "file management"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Operating Systems & Software",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "The operating system manages files, directories, and permissions."
   },
   {
     "Question Title": "Programs written in high-level programming languages",
@@ -17524,7 +17027,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "High-level languages use human-readable syntax and require translation to machine code."
   },
@@ -17548,7 +17051,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Documentation is required throughout every phase of software development."
   },
@@ -17579,7 +17082,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Testing discovers logical and runtime errors after syntax errors are resolved."
   },
@@ -18302,7 +17805,7 @@
     "topic": "Operators & Expressions",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "5 % 2 = 1 runs before subtraction: 9 - 1 = 8."
   },
@@ -18337,36 +17840,6 @@
     "brief explanation": "6 - (4 / 4) + 24 = 6 - 1 + 24 = 29."
   },
   {
-    "Question Title": "What is the value of the following expression? math.cos(60.0*math.pi/180.0)",
-    "Code Block": "math.cos(60.0*math.pi/180.0)",
-    "choices": [
-      {
-        "A": "60.0"
-      },
-      {
-        "B": "0.5"
-      },
-      {
-        "C": "0.866"
-      },
-      {
-        "D": "30.0"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "math",
-      "trigonometry"
-    ],
-    "Classification": "Python Basics",
-    "topic": "Operators & Expressions",
-    "level": "easy",
-    "source": "Final Fall 2018/2019",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "cos(60 degrees) = cos(pi/3) = 0.5."
-  },
-  {
     "Question Title": "Given two integers M = 3, N = 5, what will be their values after executing the following code?",
     "Code Block": "M = M*N\nN = M/N\nM = M/N",
     "choices": [
@@ -18393,7 +17866,7 @@
     "topic": "Variables & Naming",
     "level": "easy",
     "source": "Final Fall 2018/2019",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "M becomes 15, N becomes 15/5 = 3, and M becomes 15/3 = 5, swapping them."
   },
@@ -18545,153 +18018,6 @@
     "brief explanation": "Computers process raw data to produce meaningful information, not the reverse."
   },
   {
-    "Question Title": "Which of the following is NOT a factor in the processor efficiency?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Data Bus Width"
-      },
-      {
-        "B": "Size of Cache Memory"
-      },
-      {
-        "C": "Number of Cores"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "CPU",
-      "performance",
-      "cache"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Data bus width, cache size, and number of cores all affect processor efficiency."
-  },
-  {
-    "Question Title": "With respect to speed of access",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Registers are faster than cache"
-      },
-      {
-        "B": "Hard disks are faster than registers"
-      },
-      {
-        "C": "flash memory is faster than RAM"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "memory hierarchy",
-      "speed"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "CPU registers are the fastest memory level, faster than cache, RAM, flash, and hard disks."
-  },
-  {
-    "Question Title": "EEPROM can be written several times",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "True"
-      },
-      {
-        "B": "False"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "EEPROM",
-      "memory",
-      "ROM"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "EEPROM (Electrically Erasable Programmable ROM) can be erased and rewritten multiple times."
-  },
-  {
-    "Question Title": "Which memory is largest in size",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "Cache level 1"
-      },
-      {
-        "B": "Registers"
-      },
-      {
-        "C": "Cache level 2"
-      },
-      {
-        "D": "RAM"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "memory hierarchy",
-      "RAM"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Among registers, L1/L2 cache, and RAM, RAM has the largest storage capacity."
-  },
-  {
-    "Question Title": "Which of the following is not a random-access device?",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "RAM"
-      },
-      {
-        "B": "Cache"
-      },
-      {
-        "C": "Magnetic Tapes"
-      },
-      {
-        "D": "None of the above"
-      }
-    ],
-    "correct choice": "C",
-    "Tags": [
-      "memory",
-      "magnetic tapes",
-      "sequential access"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "Magnetic tapes provide sequential access, not random access."
-  },
-  {
     "Question Title": "Mac OS is a system software",
     "Code Block": "",
     "choices": [
@@ -18711,7 +18037,7 @@
     "topic": "Operating Systems & Software",
     "level": "easy",
     "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "macOS is an operating system, which is classified as system software."
   },
@@ -18741,7 +18067,7 @@
     "topic": "PDLC & Programming Languages",
     "level": "easy",
     "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Documentation is an ongoing activity across analysis, design, coding, testing, and maintenance."
   },
@@ -19668,36 +18994,6 @@
     "brief explanation": "% and * share precedence and evaluate left-to-right: (11 % 5) * 3 = 1 * 3 = 3."
   },
   {
-    "Question Title": "What is the value of the following expression: math.sin(30.0*math.pi/180.0)",
-    "Code Block": "math.sin(30.0*math.pi/180.0)",
-    "choices": [
-      {
-        "A": "60.0"
-      },
-      {
-        "B": "0.5"
-      },
-      {
-        "C": "0.866"
-      },
-      {
-        "D": "30.0"
-      }
-    ],
-    "correct choice": "B",
-    "Tags": [
-      "math",
-      "trigonometry"
-    ],
-    "Classification": "Python Basics",
-    "topic": "Operators & Expressions",
-    "level": "easy",
-    "source": "Final Fall 2017/2018",
-    "topic_excluded": true,
-    "exam_excluded": false,
-    "brief explanation": "30 degrees converted to radians is pi/6, and sin(pi/6) = 0.5."
-  },
-  {
     "Question Title": "Let X=5. Then executing the line: X+1 = X",
     "Code Block": "X = 5\nX+1 = X",
     "choices": [
@@ -19724,7 +19020,7 @@
     "topic": "Variables & Naming",
     "level": "easy",
     "source": "Final Fall 2017/2018",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": false,
     "brief explanation": "An expression (X+1) cannot appear on the left-hand side of an assignment; this causes a SyntaxError (compile-time error)."
   },
@@ -19835,7 +19131,7 @@
     "topic": "Operating Systems & Software",
     "level": "easy",
     "source": "Term spring 26",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "Linux is an operating system (system software), whereas Word, Photoshop, and Chrome are application software."
   },
@@ -20835,7 +20131,7 @@
     "topic": "Variables & Naming",
     "level": "easy",
     "source": "Term spring 26",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "Python supports simultaneous tuple packing and unpacking (X, Y = Y, X) to swap two variables cleanly."
   },
@@ -20866,40 +20162,9 @@
     "topic": "Variables & Naming",
     "level": "easy",
     "source": "Term spring 26",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "Python identifiers can only contain letters, digits, and underscores; dots (.) are attribute access operators and not allowed in variable names."
-  },
-  {
-    "Question Title": "While working, OS is running from",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "HDD"
-      },
-      {
-        "B": "CD"
-      },
-      {
-        "C": "ROM"
-      },
-      {
-        "D": "None of them"
-      }
-    ],
-    "correct choice": "D",
-    "Tags": [
-      "operating system",
-      "memory",
-      "RAM"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Memory & Storage",
-    "level": "easy",
-    "source": "Term Fall 25",
     "topic_excluded": true,
     "exam_excluded": true,
-    "brief explanation": "Once booted, an operating system runs actively from RAM (main memory), which is not listed among the choices."
+    "brief explanation": "Python identifiers can only contain letters, digits, and underscores; dots (.) are attribute access operators and not allowed in variable names."
   },
   {
     "Question Title": "Which phase programmers use a language such as Python?",
@@ -22262,7 +21527,7 @@
     "topic": "Flowcharts",
     "level": "easy",
     "source": "Term Fall 24",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": true,
     "brief explanation": "Algorithms are designed using flowcharts and pseudocode during the Program Design phase."
   },
@@ -22509,7 +21774,7 @@
     "topic": "Error Types",
     "level": "easy",
     "source": "Term Fall 24",
-    "topic_excluded": false,
+    "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "The 'if' header is missing a trailing colon (:), which causes a SyntaxError."
   },
@@ -22665,37 +21930,6 @@
     "topic_excluded": true,
     "exam_excluded": true,
     "brief explanation": "area is calculated as 3 * 2 = 6 before len is incremented, so print(area) outputs 6."
-  },
-  {
-    "Question Title": "Python relies on indentation to define _____",
-    "Code Block": "",
-    "choices": [
-      {
-        "A": "blocks"
-      },
-      {
-        "B": "functions"
-      },
-      {
-        "C": "if statement"
-      },
-      {
-        "D": "while statement"
-      }
-    ],
-    "correct choice": "A",
-    "Tags": [
-      "indentation",
-      "syntax",
-      "blocks"
-    ],
-    "Classification": "Computational Thinking",
-    "topic": "Computer Fundamentals",
-    "level": "easy",
-    "source": "Term Fall 23",
-    "topic_excluded": false,
-    "exam_excluded": true,
-    "brief explanation": "Unlike languages that use curly braces, Python uses whitespace indentation to delimit code blocks."
   },
   {
     "Question Title": "_____ is English-like language used in program design and can be easily transformed into a programming language.",
