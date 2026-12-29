@@ -26,7 +26,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Yes/No decision branches are represented by a diamond shape in flowcharts."
   },
   {
@@ -57,7 +57,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "7 // 2 performs integer floor division yielding int 3. (6 / 2 and 3 ** 1.0 return float 3.0; int('3.0') raises ValueError.)"
   },
   {
@@ -87,7 +87,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Mona's list becomes ['011', '015'] (len 2), and book['Ali'][1] is '012'."
   },
   {
@@ -117,7 +117,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "not True or False is False; not (True and False) is not False = True."
   },
   {
@@ -147,7 +147,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Row 0 adds 3, Row 1 adds 1 then breaks at 0 (skipping 0 and 3), Row 2 adds 3. Total = 7."
   },
   {
@@ -177,7 +177,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Python executes top to bottom; calling greet() before its def raises NameError."
   },
   {
@@ -207,7 +207,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Opening a nonexistent file in default read mode ('r') raises FileNotFoundError."
   },
   {
@@ -238,7 +238,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "JOIN matches the primary key students.id to the foreign key enrollments.student_id."
   },
   {
@@ -268,7 +268,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Binary search requires a sorted list to discard the correct half at each step."
   },
   {
@@ -298,7 +298,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "K-means takes the unlabeled dataset of feature points and the desired number of clusters k."
   },
   {
@@ -328,7 +328,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Tokens are short text chunks (words, subwords, or punctuation) that LLMs process."
   },
   {
@@ -358,7 +358,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "IMAP syncs and reads messages kept on the mail server; SMTP is used for sending."
   },
   {
@@ -388,7 +388,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Once conversation length exceeds the context window, earlier tokens fall outside what the model sees."
   },
   {
@@ -418,7 +418,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Pre-training exposes the model to massive text and code corpora to learn language patterns and facts."
   },
   {
@@ -449,7 +449,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Running the completed code with many inputs to find and fix errors before release is Debugging and Testing."
   },
   {
@@ -479,7 +479,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "An IDE integrates code editing, running, and debugging tools to help write programs and fix errors."
   },
   {
@@ -510,7 +510,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Starting from f = 1 and multiplying by i = 1, 2, ..., n computes the factorial 1 × 2 × ... × n."
   },
   {
@@ -540,7 +540,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "7 % 2 == 0 is False (enters outer else), and 7 > 5 is True, so it prints C."
   },
   {
@@ -570,7 +570,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "The `in` operator checks dictionary keys only: 'a' is a key (True), 1 is a value (False)."
   },
   {
@@ -601,7 +601,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "sorted(a) returns a new sorted list leaving a unchanged; appending 0 to a does not affect b."
   },
   {
@@ -632,7 +632,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "b = a aliases the same list object, so b.append(4) mutates a as well."
   },
   {
@@ -662,7 +662,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "'cat' is in 'concatenate' (True); 'Cat' fails case-sensitivity (False); 'tea' is not contiguous (False)."
   },
   {
@@ -693,7 +693,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "'banana' has 3 'a's, and replace('an', 'AN') replaces both occurrences yielding 'bANANa'."
   },
   {
@@ -724,7 +724,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "strip() yields 'Hello World' (length 11); lower().startswith('hello') is True."
   },
   {
@@ -754,7 +754,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Tuple unpacking sets x = 3, y = 7; y - x is 4 and point[0] * 2 is 6."
   },
   {
@@ -785,7 +785,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Primary keys enforce uniqueness; inserting duplicate id 3 fails with a constraint error."
   },
   {
@@ -815,7 +815,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "In relational terminology, a column is an attribute, a row is a tuple/record, and a table is a relation."
   },
   {
@@ -846,7 +846,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Row id=3 is Luxor (1800); adding 100 updates its price to 1900."
   },
   {
@@ -877,7 +877,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Only Cairo has days < 4 (3), so deleting it leaves 4 rows."
   },
   {
@@ -908,7 +908,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "After inserting Fayoum (700), both Cairo (900) and Fayoum (700) have price < 1000."
   },
   {
@@ -939,7 +939,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Two rows match days = 4 (Luxor, Dahab), and SELECT requests two columns (city, price)."
   },
   {
@@ -970,7 +970,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "write() requires a str argument; passing int 10 raises TypeError."
   },
   {
@@ -1000,7 +1000,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "int() accepts strings containing base-10 digits, so 'ten' triggers a ValueError."
   },
   {
@@ -1031,7 +1031,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "int('3.5') raises ValueError because the string contains a decimal point; int(3.5) truncates to 3."
   },
   {
@@ -1062,7 +1062,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Each of 'hi\\n', 'to\\n', 'me\\n' has length 3 (including '\\n'), so 3 × 3 = 9."
   },
   {
@@ -1093,7 +1093,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "rstrip() removes the trailing '\\n' from each file line so print() doesn't emit a double newline."
   },
   {
@@ -1124,7 +1124,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Arguments bind positionally: name = 20, age = 'Ali', so 20 + ' is ' raises TypeError."
   },
   {
@@ -1155,7 +1155,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Passing a list passes a reference; two appends add two 0s, increasing len(nums) from 2 to 4."
   },
   {
@@ -1186,7 +1186,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "f(3) prints 6 and has no return statement, so r is None, printing 6 then None."
   },
   {
@@ -1217,7 +1217,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "'Programming' has 3 vowels (o, a, i); 'SKY' has 0 vowels. Prints 3 0."
   },
   {
@@ -1248,7 +1248,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "HTTPS adds TLS encryption for confidentiality/integrity and verifies the server's identity."
   },
   {
@@ -1279,7 +1279,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "JSON represents data as key-value pairs inside curly braces using double-quoted strings."
   },
   {
@@ -1309,7 +1309,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Reassigning i inside the loop body does not affect the next value pulled from range(3): prints 0 1 2."
   },
   {
@@ -1339,7 +1339,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "For a='A', b loops '1','2' (A1 A2); then for a='B', b loops '1','2' (B1 B2)."
   },
   {
@@ -1369,7 +1369,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "i=1 adds 1+2+3=6; i=2 adds 2+4+6=12. Total = 6 + 12 = 18."
   },
   {
@@ -1399,7 +1399,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Rows build '1', '12', and '123' respectively."
   },
   {
@@ -1429,7 +1429,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "'python' (6) -> 'ytho' (4) -> 'th' (2). len > 2 is now False, so it prints 'th'."
   },
   {
@@ -1459,7 +1459,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Adds 5 and 8, then stops on sentinel -1 without adding it: 5 + 8 = 13."
   },
   {
@@ -1490,7 +1490,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "The number of dimensions equals the number of features per record: 4."
   },
   {
@@ -1520,7 +1520,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Testing on unseen data measures how well the model generalizes rather than memorizes."
   },
   {
@@ -1550,7 +1550,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "The target output category being predicted (spam / not spam) is the label."
   },
   {
@@ -1581,7 +1581,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "In Python, '3' == 3 is False, '3' == '3' is True, and 3 == 3 is True."
   },
   {
@@ -1611,7 +1611,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Everything after # is ignored as a comment, so x stays 5 and print(x * 2) prints 10."
   },
   {
@@ -1641,7 +1641,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "x = y overwrites x with 9, so y = x copies 9 back into y, printing 9 9."
   },
   {
@@ -1671,7 +1671,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Python is case-sensitive; the built-in is lowercase print(), so Print raises NameError."
   },
   {
@@ -1701,7 +1701,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "2total starts with a digit, total-2 has a hyphen, and class is a reserved keyword; total_2 is valid."
   },
   {
@@ -1732,7 +1732,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "'tea' matches price 5; 'cola' is absent so the function returns None."
   },
   {
@@ -1762,7 +1762,7 @@
     "level": "medium",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "Because `else: return -1` is inside the loop, it checks only index 0: 6 != 4 returns -1; 4 == 4 returns 0."
   },
   {
@@ -1792,7 +1792,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "For 6, A[3]=7 > 6 returns -1 early; for 9, it matches at index 4."
   },
   {
@@ -1822,7 +1822,7 @@
     "level": "easy",
     "source": "Practice Exam Fall 2026",
     "topic_excluded": false,
-    "exam_excluded": true,
+    "exam_excluded": false,
     "brief explanation": "'Sara' is in row index 1, column index 1, returning the tuple (1, 1)."
   },
   {
@@ -3043,7 +3043,7 @@
     "topic": "Nested Loops",
     "level": "medium",
     "source": "Final Fall 2025",
-    "topic_excluded": true,
+    "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "Out of 25 pairs (i, j) with i, j in 0..4, 13 have even sum and 12 have odd sum. continue skips even sums, leaving count = 12."
   },
@@ -3376,6 +3376,248 @@
     "topic_excluded": false,
     "exam_excluded": false,
     "brief explanation": "The built-in type() function returns the object's class, so type(var) == str checks for a string."
+  },
+  {
+    "Question Title": "What is cache memory used for?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Long-term storage"
+      },
+      {
+        "B": "Quick access to frequently used data"
+      },
+      {
+        "C": "Network buffering"
+      },
+      {
+        "D": "Display of images"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "cache",
+      "memory"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Memory & Storage",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Cache speeds up CPU access by storing frequently/recently used instructions and data."
+  },
+  {
+    "Question Title": "A main disadvantage of star topology:",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "High cost"
+      },
+      {
+        "B": "Complex design"
+      },
+      {
+        "C": "Single point of failure"
+      },
+      {
+        "D": "Requires more hardware"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "networks",
+      "star topology"
+    ],
+    "Classification": "How Apps & Web Work",
+    "topic": "Networks & Topologies",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "If the central hub/switch fails, the entire star network goes down."
+  },
+  {
+    "Question Title": "Which unit retrieves data in advance in the CPU?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Decode unit"
+      },
+      {
+        "B": "Arithmetic unit"
+      },
+      {
+        "C": "Control unit"
+      },
+      {
+        "D": "Prefetch unit"
+      }
+    ],
+    "correct choice": "D",
+    "Tags": [
+      "CPU",
+      "prefetch unit"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Computer Hardware & CPU",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "The prefetch unit fetches upcoming instructions/data into the CPU ahead of execution."
+  },
+  {
+    "Question Title": "What does the GPU primarily handle?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Data storage"
+      },
+      {
+        "B": "Image and video processing"
+      },
+      {
+        "C": "CPU instructions"
+      },
+      {
+        "D": "Motherboard connections"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "GPU",
+      "hardware"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Computer Hardware & CPU",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "GPUs specialize in parallel graphics, image, and video processing."
+  },
+  {
+    "Question Title": "What is an expansion slot used for?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Cooling the system"
+      },
+      {
+        "B": "Adding additional hardware capabilities"
+      },
+      {
+        "C": "Increasing power supply"
+      },
+      {
+        "D": "Storing data"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "hardware",
+      "motherboard",
+      "expansion slot"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Computer Hardware & CPU",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Expansion slots allow installing cards (GPU, network, sound) to extend hardware capabilities."
+  },
+  {
+    "Question Title": "In star topology, all devices connected to:",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "Each other directly"
+      },
+      {
+        "B": "A central hub or switch"
+      },
+      {
+        "C": "A single cable"
+      },
+      {
+        "D": "Multiple routers"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "networks",
+      "star topology"
+    ],
+    "Classification": "How Apps & Web Work",
+    "topic": "Networks & Topologies",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "In a star topology, every node connects to a central switch or hub."
+  },
+  {
+    "Question Title": "Autonomous drones can take decisions based on:",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "remote control"
+      },
+      {
+        "B": "sensor data"
+      },
+      {
+        "C": "both a and b are true"
+      },
+      {
+        "D": "none are true"
+      }
+    ],
+    "correct choice": "B",
+    "Tags": [
+      "drones",
+      "sensors",
+      "autonomy"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Computer Fundamentals",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Autonomous drones rely on onboard sensor data rather than manual remote control."
+  },
+  {
+    "Question Title": "Which is the fastest type of memory in a computer?",
+    "Code Block": "",
+    "choices": [
+      {
+        "A": "RAM"
+      },
+      {
+        "B": "ROM"
+      },
+      {
+        "C": "Registers"
+      },
+      {
+        "D": "Hard disk"
+      }
+    ],
+    "correct choice": "C",
+    "Tags": [
+      "memory hierarchy",
+      "registers"
+    ],
+    "Classification": "Computational Thinking",
+    "topic": "Memory & Storage",
+    "level": "easy",
+    "source": "Final Fall 2025",
+    "topic_excluded": false,
+    "exam_excluded": false,
+    "brief explanation": "Registers inside the CPU offer the fastest access speed of all computer memory tiers."
   },
   {
     "Question Title": "Programs that use interpreters are usually ___ than programs that use compilers.",
